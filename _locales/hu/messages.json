@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Rajzoljon bármely weboldalon egyszerű rajzeszközökkel, majd nyomtassa ki az eredményt."
+   },
+   "AppName": {
+      "message": "Web Paint a Google Chrome™-hoz"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Kezdőlap"
+   },
+   "RateUs": {
+      "message": "Kérjük, értékelje minket!"
+   },
+   "aria_shapes": {
+      "message": "Alakzatok"
+   },
+   "aria_tools": {
+      "message": "Eszközök"
+   },
+   "cmd_passthrough": {
+      "message": "Átkattintási mód be- és kikapcsolása"
+   },
+   "cmd_toggle": {
+      "message": "Web Paint be- és kikapcsolása az aktuális oldalon"
+   },
+   "context_1": {
+      "message": "Megnyitás lapon"
+   },
+   "context_2": {
+      "message": "Megnyitás az oldalon"
+   },
+   "context_3": {
+      "message": "Megnyitás ablakban"
+   },
+   "context_4": {
+      "message": "Megnyitás felugró ablakban"
+   },
+   "hint_eraser": {
+      "message": "Húzza végig bármely vonalon vagy alakzaton a törléséhez."
+   },
+   "hint_select": {
+      "message": "Kattintson egy rajzra a kijelöléséhez, majd húzza a mozgatásához. A törléshez nyomja meg a \u003Cb>Delete\u003C/b> billentyűt."
+   },
+   "msg_capture_error": {
+      "message": "Nem sikerült rögzíteni ezt az oldalt"
+   },
+   "msg_captured": {
+      "message": "Képernyőkép elkészült"
+   },
+   "msg_cleared": {
+      "message": "Vászon törölve"
+   },
+   "msg_export_error": {
+      "message": "Nem sikerült exportálni a rajzot"
+   },
+   "msg_exported": {
+      "message": "PNG exportálva"
+   },
+   "msg_help": {
+      "message": "Válasszon eszközt, majd rajzoljon az oldalra"
+   },
+   "msg_inject_error": {
+      "message": "A Web Paint nem tud rajzolni ezen az oldalon"
+   },
+   "msg_nothing_clear": {
+      "message": "Nincs mit törölni"
+   },
+   "msg_onboard": {
+      "message": "Válasszon egy eszközt, és rajzoljon közvetlenül az oldalra. Az eszköztár fejlécét húzva bárhová mozgathatja."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: az átkattintás bekapcsolva - nyomja meg az Alt+Shift+W vagy az Esc billentyűt a rajzoláshoz"
+   },
+   "msg_saved": {
+      "message": "Rajz elmentve"
+   },
+   "shape_arrow": {
+      "message": "Nyíl"
+   },
+   "shape_ellipse": {
+      "message": "Kör"
+   },
+   "shape_hexagon": {
+      "message": "Hatszög"
+   },
+   "shape_line": {
+      "message": "Vonal"
+   },
+   "shape_rect": {
+      "message": "Téglalap"
+   },
+   "shape_triangle": {
+      "message": "Háromszög"
+   },
+   "text_14": {
+      "message": "Duplikálás"
+   },
+   "text_15": {
+      "message": "Törlés"
+   },
+   "text_16": {
+      "message": "Speciális"
+   },
+   "text_17": {
+      "message": "Vászon háttere"
+   },
+   "text_18": {
+      "message": "PNG mentése"
+   },
+   "text_19": {
+      "message": "Nyomtatás"
+   },
+   "text_2": {
+      "message": "Kitöltés"
+   },
+   "text_20": {
+      "message": "Képernyőkép"
+   },
+   "text_21": {
+      "message": "Rajz mentése"
+   },
+   "text_22": {
+      "message": "Értem"
+   },
+   "text_4": {
+      "message": "Körvonal"
+   },
+   "text_5": {
+      "message": "Árnyék"
+   },
+   "text_color": {
+      "message": "Szín"
+   },
+   "text_density": {
+      "message": "Sűrűség"
+   },
+   "text_offset": {
+      "message": "Eltolás"
+   },
+   "text_opacity": {
+      "message": "Fedettség"
+   },
+   "text_placeholder": {
+      "message": "Írjon…"
+   },
+   "text_size": {
+      "message": "Méret"
+   },
+   "text_spread": {
+      "message": "Szórás"
+   },
+   "text_textcolor": {
+      "message": "Szöveg"
+   },
+   "title_1": {
+      "message": "Bezárás"
+   },
+   "title_25": {
+      "message": "Az összes rajz törlése"
+   },
+   "title_3": {
+      "message": "Visszavonás"
+   },
+   "title_35": {
+      "message": "Kattintás az alatta lévő oldalra (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Nagyítás visszaállítása"
+   },
+   "title_38": {
+      "message": "Minimalizálás"
+   },
+   "title_4": {
+      "message": "Ismétlés"
+   },
+   "title_custom_bg": {
+      "message": "Egyéni háttér"
+   },
+   "title_custom_color": {
+      "message": "Egyéni szín"
+   },
+   "title_expand": {
+      "message": "A Web Paint kibontása"
+   },
+   "title_help": {
+      "message": "Súgó"
+   },
+   "title_nofill": {
+      "message": "Nincs kitöltés"
+   },
+   "title_transparent": {
+      "message": "Átlátszó"
+   },
+   "title_zoomin": {
+      "message": "Nagyítás"
+   },
+   "title_zoomout": {
+      "message": "Kicsinyítés"
+   },
+   "tool_draw": {
+      "message": "Toll"
+   },
+   "tool_eraser": {
+      "message": "Radír"
+   },
+   "tool_select": {
+      "message": "Kijelölés és mozgatás"
+   },
+   "tool_shapes": {
+      "message": "Alakzatok"
+   },
+   "tool_spray": {
+      "message": "Festékszóró"
+   },
+   "tool_text": {
+      "message": "Szöveg"
+   }
+}

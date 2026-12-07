@@ -6,19 +6,16 @@ PhotoGrid Annotator adds photography composition guides, annotation shortcuts, a
 
 This is an unofficial modification of **Web Paint for Google Chrome™ 3.2.0**, published by **Free Apps**. The drawing engine, floating toolbar, existing drawing tools, and their bundled assets come from that release. [Original Chrome Web Store listing](https://chromewebstore.google.com/detail/web-paint-for-google-chro/efifccmcdofkcjcleapkaeedlhcejcmd)
 
-This repository contains the PhotoGrid changes and a build script. The build takes the original extension files from your own Chrome installation. Those files retain their original ownership and terms.
+## Install in Chrome
 
-## Build and load in Chrome
-
-1. Install Web Paint for Google Chrome™ 3.2.0 from the Chrome Web Store. Its extension ID is `efifccmcdofkcjcleapkaeedlhcejcmd`.
-2. Find the original extension folder that contains `manifest.json`. On Linux with Chrome's default profile, the usual path is `~/.config/google-chrome/Default/Extensions/efifccmcdofkcjcleapkaeedlhcejcmd/3.2.0_0`.
-3. Run the following command from this repository with Python 3.9 or later. Replace the example path with the original extension folder.
+1. Clone the repository.
 
    ```sh
-   python3 build.py /path/to/web-paint/3.2.0_0
+   git clone https://github.com/jinchengli2022/PhotoGrid-Annotator.git
    ```
 
-4. Open `chrome://extensions/`, enable Developer mode, select **Load unpacked**, and choose `dist/PhotoGrid-Annotator`.
+2. Open `chrome://extensions/` and enable **Developer mode**.
+3. Select **Load unpacked** and choose the cloned `PhotoGrid-Annotator` folder containing `manifest.json`.
 
 Check `chrome://extensions/shortcuts` if the original extension already uses `Alt+W`.
 

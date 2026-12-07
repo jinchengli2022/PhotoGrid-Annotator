@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Dibuixa a qualsevol lloc web amb eines de dibuix senzilles i imprimeix el resultat."
+   },
+   "AppName": {
+      "message": "Web Paint per a Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Pàgina d'inici"
+   },
+   "RateUs": {
+      "message": "Valoreu-nos!"
+   },
+   "aria_shapes": {
+      "message": "Formes"
+   },
+   "aria_tools": {
+      "message": "Eines"
+   },
+   "cmd_passthrough": {
+      "message": "Activa o desactiva el mode de clic a través"
+   },
+   "cmd_toggle": {
+      "message": "Activa o desactiva Web Paint a la pàgina actual"
+   },
+   "context_1": {
+      "message": "Obre en una pestanya"
+   },
+   "context_2": {
+      "message": "Obre a la pàgina"
+   },
+   "context_3": {
+      "message": "Obre en una finestra"
+   },
+   "context_4": {
+      "message": "Obre en una finestra emergent"
+   },
+   "hint_eraser": {
+      "message": "Arrossega per sobre de qualsevol traç o forma per esborrar-lo."
+   },
+   "hint_select": {
+      "message": "Fes clic a qualsevol dibuix per seleccionar-lo i arrossega'l per moure'l. Prem \u003Cb>Supr\u003C/b> per eliminar-lo."
+   },
+   "msg_capture_error": {
+      "message": "No s'ha pogut capturar aquesta pàgina"
+   },
+   "msg_captured": {
+      "message": "Captura de pantalla feta"
+   },
+   "msg_cleared": {
+      "message": "Llenç esborrat"
+   },
+   "msg_export_error": {
+      "message": "No s'ha pogut exportar el dibuix"
+   },
+   "msg_exported": {
+      "message": "PNG exportat"
+   },
+   "msg_help": {
+      "message": "Tria una eina i dibuixa a la pàgina"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint no pot dibuixar en aquesta pàgina"
+   },
+   "msg_nothing_clear": {
+      "message": "No hi ha res per esborrar"
+   },
+   "msg_onboard": {
+      "message": "Tria una eina i dibuixa directament a la pàgina. Arrossega la capçalera de la barra d'eines per moure-la on vulguis."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: el clic a través està activat - prem Alt+Shift+W o Esc per tornar a dibuixar"
+   },
+   "msg_saved": {
+      "message": "Dibuix desat"
+   },
+   "shape_arrow": {
+      "message": "Fletxa"
+   },
+   "shape_ellipse": {
+      "message": "Cercle"
+   },
+   "shape_hexagon": {
+      "message": "Hexàgon"
+   },
+   "shape_line": {
+      "message": "Línia"
+   },
+   "shape_rect": {
+      "message": "Rectangle"
+   },
+   "shape_triangle": {
+      "message": "Triangle"
+   },
+   "text_14": {
+      "message": "Duplica"
+   },
+   "text_15": {
+      "message": "Suprimeix"
+   },
+   "text_16": {
+      "message": "Avançat"
+   },
+   "text_17": {
+      "message": "Fons del llenç"
+   },
+   "text_18": {
+      "message": "Desa PNG"
+   },
+   "text_19": {
+      "message": "Imprimeix"
+   },
+   "text_2": {
+      "message": "Emplenat"
+   },
+   "text_20": {
+      "message": "Captura de pantalla"
+   },
+   "text_21": {
+      "message": "Desa el dibuix"
+   },
+   "text_22": {
+      "message": "Entesos"
+   },
+   "text_4": {
+      "message": "Traç"
+   },
+   "text_5": {
+      "message": "Ombra"
+   },
+   "text_color": {
+      "message": "Color"
+   },
+   "text_density": {
+      "message": "Densitat"
+   },
+   "text_offset": {
+      "message": "Distància"
+   },
+   "text_opacity": {
+      "message": "Opacitat"
+   },
+   "text_placeholder": {
+      "message": "Escriu…"
+   },
+   "text_size": {
+      "message": "Mida"
+   },
+   "text_spread": {
+      "message": "Radi"
+   },
+   "text_textcolor": {
+      "message": "Text"
+   },
+   "title_1": {
+      "message": "Tanca"
+   },
+   "title_25": {
+      "message": "Esborra tots els dibuixos"
+   },
+   "title_3": {
+      "message": "Desfés"
+   },
+   "title_35": {
+      "message": "Fes clic a la pàgina de sota (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Restableix el zoom"
+   },
+   "title_38": {
+      "message": "Minimitza"
+   },
+   "title_4": {
+      "message": "Refés"
+   },
+   "title_custom_bg": {
+      "message": "Fons personalitzat"
+   },
+   "title_custom_color": {
+      "message": "Color personalitzat"
+   },
+   "title_expand": {
+      "message": "Expandeix Web Paint"
+   },
+   "title_help": {
+      "message": "Ajuda"
+   },
+   "title_nofill": {
+      "message": "Sense emplenat"
+   },
+   "title_transparent": {
+      "message": "Transparent"
+   },
+   "title_zoomin": {
+      "message": "Amplia"
+   },
+   "title_zoomout": {
+      "message": "Redueix"
+   },
+   "tool_draw": {
+      "message": "Llapis"
+   },
+   "tool_eraser": {
+      "message": "Goma"
+   },
+   "tool_select": {
+      "message": "Selecciona i mou"
+   },
+   "tool_shapes": {
+      "message": "Formes"
+   },
+   "tool_spray": {
+      "message": "Esprai"
+   },
+   "tool_text": {
+      "message": "Text"
+   }
+}

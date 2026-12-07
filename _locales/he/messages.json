@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "צייר על כל אתר בעזרת כלי ציור פשוטים, ואז הדפס את התוצאה."
+   },
+   "AppName": {
+      "message": "Web Paint עבור Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "דף הבית"
+   },
+   "RateUs": {
+      "message": "אנא דרג אותנו!"
+   },
+   "aria_shapes": {
+      "message": "צורות"
+   },
+   "aria_tools": {
+      "message": "כלים"
+   },
+   "cmd_passthrough": {
+      "message": "החלפת מצב מעבר לחיצות"
+   },
+   "cmd_toggle": {
+      "message": "הפעלה וכיבוי של Web Paint בדף הנוכחי"
+   },
+   "context_1": {
+      "message": "פתח בכרטיסייה"
+   },
+   "context_2": {
+      "message": "פתח בתוך הדף"
+   },
+   "context_3": {
+      "message": "פתח בחלון"
+   },
+   "context_4": {
+      "message": "פתח בחלון קופץ"
+   },
+   "hint_eraser": {
+      "message": "גרור על כל קו או צורה כדי למחוק אותם."
+   },
+   "hint_select": {
+      "message": "לחץ על ציור כדי לבחור אותו, ואז גרור כדי להזיז. הקש \u003Cb>Delete\u003C/b> כדי למחוק אותו."
+   },
+   "msg_capture_error": {
+      "message": "לא ניתן לצלם את הדף הזה"
+   },
+   "msg_captured": {
+      "message": "צילום המסך בוצע"
+   },
+   "msg_cleared": {
+      "message": "הקנבס נוקה"
+   },
+   "msg_export_error": {
+      "message": "לא ניתן לייצא את הציור"
+   },
+   "msg_exported": {
+      "message": "ייצוא PNG הושלם"
+   },
+   "msg_help": {
+      "message": "בחר כלי וצייר על הדף"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint לא יכול לצייר בדף הזה"
+   },
+   "msg_nothing_clear": {
+      "message": "אין מה לנקות"
+   },
+   "msg_onboard": {
+      "message": "בחר כלי וצייר ישירות על הדף. גרור את כותרת סרגל הכלים כדי להזיז אותו לכל מקום."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: מצב מעבר לחיצות פעיל - הקש Alt+Shift+W או Esc כדי לצייר שוב"
+   },
+   "msg_saved": {
+      "message": "הציור נשמר"
+   },
+   "shape_arrow": {
+      "message": "חץ"
+   },
+   "shape_ellipse": {
+      "message": "עיגול"
+   },
+   "shape_hexagon": {
+      "message": "משושה"
+   },
+   "shape_line": {
+      "message": "קו"
+   },
+   "shape_rect": {
+      "message": "מלבן"
+   },
+   "shape_triangle": {
+      "message": "משולש"
+   },
+   "text_14": {
+      "message": "שכפול"
+   },
+   "text_15": {
+      "message": "מחיקה"
+   },
+   "text_16": {
+      "message": "מתקדם"
+   },
+   "text_17": {
+      "message": "רקע הקנבס"
+   },
+   "text_18": {
+      "message": "שמור PNG"
+   },
+   "text_19": {
+      "message": "הדפסה"
+   },
+   "text_2": {
+      "message": "מילוי"
+   },
+   "text_20": {
+      "message": "צילום מסך"
+   },
+   "text_21": {
+      "message": "שמור ציור"
+   },
+   "text_22": {
+      "message": "הבנתי"
+   },
+   "text_4": {
+      "message": "מתאר"
+   },
+   "text_5": {
+      "message": "צל"
+   },
+   "text_color": {
+      "message": "צבע"
+   },
+   "text_density": {
+      "message": "צפיפות"
+   },
+   "text_offset": {
+      "message": "היסט"
+   },
+   "text_opacity": {
+      "message": "אטימות"
+   },
+   "text_placeholder": {
+      "message": "הקלד…"
+   },
+   "text_size": {
+      "message": "גודל"
+   },
+   "text_spread": {
+      "message": "פיזור"
+   },
+   "text_textcolor": {
+      "message": "צבע טקסט"
+   },
+   "title_1": {
+      "message": "סגירה"
+   },
+   "title_25": {
+      "message": "ניקוי כל הציורים"
+   },
+   "title_3": {
+      "message": "ביטול"
+   },
+   "title_35": {
+      "message": "מעבר לחיצות אל הדף (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "איפוס הזום"
+   },
+   "title_38": {
+      "message": "מזעור"
+   },
+   "title_4": {
+      "message": "ביצוע מחדש"
+   },
+   "title_custom_bg": {
+      "message": "רקע מותאם אישית"
+   },
+   "title_custom_color": {
+      "message": "צבע מותאם אישית"
+   },
+   "title_expand": {
+      "message": "הרחבת Web Paint"
+   },
+   "title_help": {
+      "message": "עזרה"
+   },
+   "title_nofill": {
+      "message": "ללא מילוי"
+   },
+   "title_transparent": {
+      "message": "שקוף"
+   },
+   "title_zoomin": {
+      "message": "הגדלה"
+   },
+   "title_zoomout": {
+      "message": "הקטנה"
+   },
+   "tool_draw": {
+      "message": "עט"
+   },
+   "tool_eraser": {
+      "message": "מחק"
+   },
+   "tool_select": {
+      "message": "בחירה והזזה"
+   },
+   "tool_shapes": {
+      "message": "צורות"
+   },
+   "tool_spray": {
+      "message": "ספריי"
+   },
+   "tool_text": {
+      "message": "טקסט"
+   }
+}

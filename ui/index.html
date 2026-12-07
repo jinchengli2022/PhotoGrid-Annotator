@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>摄影Web赏析工具</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/index.css">
+  </head>
+  <body>
+    <div class="wp-root">
+      <div class="wp-board"></div>
+      <canvas class="wp-canvas" id="wp-canvas" tabindex="-1"></canvas>
+
+      <div class="wp-panel" id="wp-panel">
+        <!-- Collapsed state -->
+        <button class="wp-pill hidden" id="wp-pill" title="Expand toolbar" data-i18nt="title_expand_photo">
+          <span class="wp-pill-logo"><span class="ms">grid_on</span></span>
+          <span class="wp-pill-name">摄影赏析</span>
+          <span class="ms wp-pill-open">open_in_full</span>
+        </button>
+
+        <!-- Expanded state -->
+        <div class="wp-card" id="wp-card">
+          <div class="wp-head" id="wp-head">
+            <span class="ms wp-grip">drag_indicator</span>
+            <span class="wp-logo"><span class="ms">grid_on</span></span>
+            <span class="wp-name">摄影赏析</span>
+            <div class="wp-spacer"></div>
+            <button class="wp-iconbtn page-only" id="wp-passthrough" title="Click through to the page (Alt+Shift+W)" data-i18nt="title_35">
+              <span class="ms">pan_tool</span>
+            </button>
+            <button class="wp-iconbtn" id="wp-help" title="Help" data-i18nt="title_help">
+              <span class="ms">help</span>
+            </button>
+            <button class="wp-iconbtn" id="wp-minimize" title="Minimize" data-i18nt="title_38">
+              <span class="ms">remove</span>
+            </button>
+            <button class="wp-iconbtn page-only" id="wp-close" title="Close" data-i18nt="title_1">
+              <span class="ms">close</span>
+            </button>
+          </div>
+
+          <div class="wp-body">
+            <div class="wp-tools" id="wp-tools" role="group" aria-label="Tools" data-i18n-aria="aria_tools"></div>
+            <div class="wp-shapes hidden" id="wp-shapes" role="group" aria-label="Shapes" data-i18n-aria="aria_shapes"></div>
+            <button class="wp-thirds" id="wp-thirds" type="button" aria-pressed="false">
+              <span class="ms" aria-hidden="true">grid_on</span>
+              <span data-i18n="tool_thirds">Rule of thirds</span>
+              <kbd id="wp-thirds-shortcut" aria-hidden="true"></kbd>
+            </button>
+            <div class="wp-hint hidden" id="wp-hint-thirds" data-i18n="hint_thirds" role="status">
+              Drag a frame around the photo. Release to add a grid, or press Esc to cancel.
+            </div>
+
+            <!-- Colour groups and sliders are rebuilt per tool. -->
+            <div id="wp-colors"></div>
+
+            <div class="wp-selact hidden" id="wp-selact">
+              <button class="wp-selbtn" id="wp-duplicate">
+                <span class="ms">content_copy</span><span data-i18n="text_14">Duplicate</span>
+              </button>
+              <button class="wp-selbtn danger" id="wp-delete">
+                <span class="ms">delete</span><span data-i18n="text_15">Delete</span>
+              </button>
+            </div>
+
+            <div class="wp-hint hidden" id="wp-hint-sel" data-i18n-html="hint_select">
+              Click any drawing to select it, then drag to move. Press <b>Delete</b> to remove it.
+            </div>
+            <div class="wp-hint hidden" id="wp-hint-eraser" data-i18n="hint_eraser">
+              Drag across any stroke or shape to erase it.
+            </div>
+
+            <div id="wp-sliders"></div>
+
+            <button class="wp-advbtn hidden" id="wp-advbtn">
+              <span class="ms">tune</span><span data-i18n="text_16">Advanced</span>
+              <span class="ms wp-caret" id="wp-caret">expand_more</span>
+            </button>
+
+            <div class="wp-adv hidden" id="wp-adv">
+              <div id="wp-adv-sliders"></div>
+              <div class="wp-group">
+                <span class="wp-label" data-i18n="text_17">Canvas background</span>
+                <div class="wp-swatches" id="wp-bg-swatches"></div>
+              </div>
+            </div>
+
+            <div class="wp-div"></div>
+
+            <div class="wp-actions">
+              <button class="wp-abtn" id="wp-undo" title="Undo (Alt+Z)" data-i18nt="photo_undo" aria-keyshortcuts="Alt+Z">
+                <span class="ms">undo</span>
+              </button>
+              <button class="wp-abtn" id="wp-redo" title="Redo (Ctrl+Shift+Z)" data-i18nt="title_4">
+                <span class="ms">redo</span>
+              </button>
+              <div class="wp-spacer"></div>
+              <button class="wp-abtn" id="wp-zoom-out" title="Zoom out" data-i18nt="title_zoomout">
+                <span class="ms">zoom_out</span>
+              </button>
+              <button class="wp-zoom" id="wp-zoom-label" title="Reset zoom" data-i18nt="title_37">100%</button>
+              <button class="wp-abtn" id="wp-zoom-in" title="Zoom in" data-i18nt="title_zoomin">
+                <span class="ms">zoom_in</span>
+              </button>
+              <div class="wp-spacer"></div>
+              <button class="wp-abtn danger" id="wp-clear" title="Clear all (Alt+D)" data-i18nt="photo_clear" aria-keyshortcuts="Alt+D">
+                <span class="ms">delete_sweep</span>
+              </button>
+            </div>
+
+            <div class="wp-exports">
+              <div class="wp-row">
+                <button class="wp-primary" id="wp-save-png">
+                  <span class="ms">download</span><span data-i18n="text_18">Save PNG</span>
+                </button>
+                <button class="wp-secondary" id="wp-print">
+                  <span class="ms">print</span><span data-i18n="text_19">Print</span>
+                </button>
+              </div>
+              <div class="wp-row">
+                <button class="wp-tertiary page-only" id="wp-screenshot" title="Save page screenshot (Alt+S)" data-i18nt="photo_save_page" aria-keyshortcuts="Alt+S">
+                  <span class="ms">screenshot_monitor</span><span data-i18n="photo_screenshot">Save screenshot</span>
+                </button>
+                <button class="wp-tertiary" id="wp-save-drawing">
+                  <span class="ms">save</span><span data-i18n="text_21">Save drawing</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="wp-foot">
+              <div class="wp-spacer"></div>
+              <span class="wp-ver" id="wp-version">v3.2</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wp-onboard hidden" id="wp-onboard">
+        <div class="wp-onboard-icon"><span class="ms">draw</span></div>
+        <div class="wp-onboard-text" data-i18n="msg_onboard">
+          Pick a tool and draw right on the page. Drag the toolbar's header to move it anywhere.
+        </div>
+        <button id="wp-onboard-ok" data-i18n="text_22">Got it</button>
+      </div>
+
+      <div class="wp-toast hidden" id="wp-toast">
+        <span class="ms">check_circle</span><span id="wp-toast-text"></span>
+      </div>
+    </div>
+
+    <script src="/js/paint.js"></script>
+    <script src="/js/capture.js"></script>
+    <script src="/js/Localization.js"></script>
+  </body>
+</html>

@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Tegn rett på hvilken som helst nettside med enkle tegneverktøy, og skriv ut resultatet."
+   },
+   "AppName": {
+      "message": "Web Paint for Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Hjemmeside"
+   },
+   "RateUs": {
+      "message": "Gi oss en vurdering!"
+   },
+   "aria_shapes": {
+      "message": "Figurer"
+   },
+   "aria_tools": {
+      "message": "Verktøy"
+   },
+   "cmd_passthrough": {
+      "message": "Slå gjennomklikk av/på"
+   },
+   "cmd_toggle": {
+      "message": "Slå Web Paint av/på på gjeldende side"
+   },
+   "context_1": {
+      "message": "Åpne i fane"
+   },
+   "context_2": {
+      "message": "Åpne på siden"
+   },
+   "context_3": {
+      "message": "Åpne i vindu"
+   },
+   "context_4": {
+      "message": "Åpne i popup"
+   },
+   "hint_eraser": {
+      "message": "Dra over en strek eller figur for å slette den."
+   },
+   "hint_select": {
+      "message": "Klikk på en tegning for å velge den, og dra for å flytte den. Trykk \u003Cb>Delete\u003C/b> for å fjerne den."
+   },
+   "msg_capture_error": {
+      "message": "Kunne ikke ta skjermbilde av denne siden"
+   },
+   "msg_captured": {
+      "message": "Skjermbilde tatt"
+   },
+   "msg_cleared": {
+      "message": "Lerretet er tømt"
+   },
+   "msg_export_error": {
+      "message": "Kunne ikke eksportere tegningen"
+   },
+   "msg_exported": {
+      "message": "PNG eksportert"
+   },
+   "msg_help": {
+      "message": "Velg et verktøy, og tegn på siden"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint kan ikke tegne på denne siden"
+   },
+   "msg_nothing_clear": {
+      "message": "Ingenting å fjerne"
+   },
+   "msg_onboard": {
+      "message": "Velg et verktøy og tegn rett på siden. Dra i verktøylinjens topplinje for å flytte den dit du vil."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: gjennomklikk er på – trykk Alt+Shift+W eller Esc for å tegne igjen"
+   },
+   "msg_saved": {
+      "message": "Tegningen er lagret"
+   },
+   "shape_arrow": {
+      "message": "Pil"
+   },
+   "shape_ellipse": {
+      "message": "Sirkel"
+   },
+   "shape_hexagon": {
+      "message": "Sekskant"
+   },
+   "shape_line": {
+      "message": "Linje"
+   },
+   "shape_rect": {
+      "message": "Rektangel"
+   },
+   "shape_triangle": {
+      "message": "Trekant"
+   },
+   "text_14": {
+      "message": "Dupliser"
+   },
+   "text_15": {
+      "message": "Slett"
+   },
+   "text_16": {
+      "message": "Avansert"
+   },
+   "text_17": {
+      "message": "Lerretets bakgrunn"
+   },
+   "text_18": {
+      "message": "Lagre PNG"
+   },
+   "text_19": {
+      "message": "Skriv ut"
+   },
+   "text_2": {
+      "message": "Fyll"
+   },
+   "text_20": {
+      "message": "Skjermbilde"
+   },
+   "text_21": {
+      "message": "Lagre tegning"
+   },
+   "text_22": {
+      "message": "Skjønner"
+   },
+   "text_4": {
+      "message": "Strek"
+   },
+   "text_5": {
+      "message": "Skygge"
+   },
+   "text_color": {
+      "message": "Farge"
+   },
+   "text_density": {
+      "message": "Tetthet"
+   },
+   "text_offset": {
+      "message": "Avstand"
+   },
+   "text_opacity": {
+      "message": "Dekning"
+   },
+   "text_placeholder": {
+      "message": "Skriv…"
+   },
+   "text_size": {
+      "message": "Størrelse"
+   },
+   "text_spread": {
+      "message": "Spredning"
+   },
+   "text_textcolor": {
+      "message": "Tekstfarge"
+   },
+   "title_1": {
+      "message": "Lukk"
+   },
+   "title_25": {
+      "message": "Fjern alle tegninger"
+   },
+   "title_3": {
+      "message": "Angre"
+   },
+   "title_35": {
+      "message": "Klikk gjennom til siden (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Tilbakestill zoom"
+   },
+   "title_38": {
+      "message": "Minimer"
+   },
+   "title_4": {
+      "message": "Gjør om"
+   },
+   "title_custom_bg": {
+      "message": "Egendefinert bakgrunn"
+   },
+   "title_custom_color": {
+      "message": "Egendefinert farge"
+   },
+   "title_expand": {
+      "message": "Utvid Web Paint"
+   },
+   "title_help": {
+      "message": "Hjelp"
+   },
+   "title_nofill": {
+      "message": "Ingen fyll"
+   },
+   "title_transparent": {
+      "message": "Gjennomsiktig"
+   },
+   "title_zoomin": {
+      "message": "Zoom inn"
+   },
+   "title_zoomout": {
+      "message": "Zoom ut"
+   },
+   "tool_draw": {
+      "message": "Penn"
+   },
+   "tool_eraser": {
+      "message": "Viskelær"
+   },
+   "tool_select": {
+      "message": "Velg og flytt"
+   },
+   "tool_shapes": {
+      "message": "Figurer"
+   },
+   "tool_spray": {
+      "message": "Spray"
+   },
+   "tool_text": {
+      "message": "Tekst"
+   }
+}

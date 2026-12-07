@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Rišite po kateri koli spletni strani s preprostimi orodji za risanje in rezultat kar natisnite."
+   },
+   "AppName": {
+      "message": "Web Paint za Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Domača stran"
+   },
+   "RateUs": {
+      "message": "Prosimo, ocenite nas!"
+   },
+   "aria_shapes": {
+      "message": "Liki"
+   },
+   "aria_tools": {
+      "message": "Orodja"
+   },
+   "cmd_passthrough": {
+      "message": "Vklopi ali izklopi klikanje skozi risbo"
+   },
+   "cmd_toggle": {
+      "message": "Vklopi ali izklopi Web Paint na trenutni strani"
+   },
+   "context_1": {
+      "message": "Odpri v zavihku"
+   },
+   "context_2": {
+      "message": "Odpri na strani"
+   },
+   "context_3": {
+      "message": "Odpri v oknu"
+   },
+   "context_4": {
+      "message": "Odpri v pojavnem oknu"
+   },
+   "hint_eraser": {
+      "message": "Povlecite čez poljubno črto ali lik, da ga izbrišete."
+   },
+   "hint_select": {
+      "message": "Kliknite risbo, da jo izberete, nato jo povlecite in premaknite. Pritisnite \u003Cb>Delete\u003C/b>, da jo odstranite."
+   },
+   "msg_capture_error": {
+      "message": "Te strani ni bilo mogoče zajeti"
+   },
+   "msg_captured": {
+      "message": "Zaslonska slika je zajeta"
+   },
+   "msg_cleared": {
+      "message": "Platno je počiščeno"
+   },
+   "msg_export_error": {
+      "message": "Risbe ni bilo mogoče izvoziti"
+   },
+   "msg_exported": {
+      "message": "PNG je izvožen"
+   },
+   "msg_help": {
+      "message": "Izberite orodje in rišite po strani"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint na tej strani ne more risati"
+   },
+   "msg_nothing_clear": {
+      "message": "Ni česa počistiti"
+   },
+   "msg_onboard": {
+      "message": "Izberite orodje in rišite kar po strani. Z vlečenjem naslovne vrstice premaknete orodno vrstico kamor koli."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: klikanje skozi risbo je vklopljeno – za risanje pritisnite Alt+Shift+W ali Esc"
+   },
+   "msg_saved": {
+      "message": "Risba je shranjena"
+   },
+   "shape_arrow": {
+      "message": "Puščica"
+   },
+   "shape_ellipse": {
+      "message": "Krog"
+   },
+   "shape_hexagon": {
+      "message": "Šestkotnik"
+   },
+   "shape_line": {
+      "message": "Črta"
+   },
+   "shape_rect": {
+      "message": "Pravokotnik"
+   },
+   "shape_triangle": {
+      "message": "Trikotnik"
+   },
+   "text_14": {
+      "message": "Podvoji"
+   },
+   "text_15": {
+      "message": "Izbriši"
+   },
+   "text_16": {
+      "message": "Napredno"
+   },
+   "text_17": {
+      "message": "Ozadje platna"
+   },
+   "text_18": {
+      "message": "Shrani PNG"
+   },
+   "text_19": {
+      "message": "Natisni"
+   },
+   "text_2": {
+      "message": "Polnilo"
+   },
+   "text_20": {
+      "message": "Zaslonska slika"
+   },
+   "text_21": {
+      "message": "Shrani risbo"
+   },
+   "text_22": {
+      "message": "Razumem"
+   },
+   "text_4": {
+      "message": "Obroba"
+   },
+   "text_5": {
+      "message": "Senca"
+   },
+   "text_color": {
+      "message": "Barva"
+   },
+   "text_density": {
+      "message": "Gostota"
+   },
+   "text_offset": {
+      "message": "Odmik"
+   },
+   "text_opacity": {
+      "message": "Prekrivnost"
+   },
+   "text_placeholder": {
+      "message": "Vpišite…"
+   },
+   "text_size": {
+      "message": "Velikost"
+   },
+   "text_spread": {
+      "message": "Razpon"
+   },
+   "text_textcolor": {
+      "message": "Barva besedila"
+   },
+   "title_1": {
+      "message": "Zapri"
+   },
+   "title_25": {
+      "message": "Počisti vse risbe"
+   },
+   "title_3": {
+      "message": "Razveljavi"
+   },
+   "title_35": {
+      "message": "Klikanje skozi risbo na stran (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Ponastavi povečavo"
+   },
+   "title_38": {
+      "message": "Skrči"
+   },
+   "title_4": {
+      "message": "Uveljavi"
+   },
+   "title_custom_bg": {
+      "message": "Ozadje po meri"
+   },
+   "title_custom_color": {
+      "message": "Barva po meri"
+   },
+   "title_expand": {
+      "message": "Razširi Web Paint"
+   },
+   "title_help": {
+      "message": "Pomoč"
+   },
+   "title_nofill": {
+      "message": "Brez polnila"
+   },
+   "title_transparent": {
+      "message": "Prosojno"
+   },
+   "title_zoomin": {
+      "message": "Povečaj"
+   },
+   "title_zoomout": {
+      "message": "Pomanjšaj"
+   },
+   "tool_draw": {
+      "message": "Svinčnik"
+   },
+   "tool_eraser": {
+      "message": "Radirka"
+   },
+   "tool_select": {
+      "message": "Izberi in premakni"
+   },
+   "tool_shapes": {
+      "message": "Liki"
+   },
+   "tool_spray": {
+      "message": "Razpršilo"
+   },
+   "tool_text": {
+      "message": "Besedilo"
+   }
+}

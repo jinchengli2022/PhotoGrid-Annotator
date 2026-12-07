@@ -1,0 +1,231 @@
+{
+   "AppDesc": {
+      "message": "Analyze photos on the web with rule-of-thirds guides and drawing tools."
+   },
+   "cmd_toggle_pen_shape": {"message": "Switch between pen and shapes"},
+   "cmd_frame_thirds": {"message": "Frame a photo with rule-of-thirds guides"},
+   "tool_thirds": {"message": "Rule of thirds"},
+   "hint_thirds": {"message": "Drag a frame around the photo. Release to add the grid, or press Esc to cancel."},
+   "title_expand_photo": {"message": "Expand toolbar"},
+   "photo_undo": {"message": "Undo (Alt+Z)"},
+   "photo_clear": {"message": "Clear drawings (Alt+D)"},
+   "photo_save_page": {"message": "Save page screenshot (Alt+S)"},
+   "photo_screenshot": {"message": "Save screenshot"},
+   "photo_grid_offscreen": {"message": "Bring the selected grid back into view to save it."},
+   "AppName": {
+      "message": "Web Paint for Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Homepage"
+   },
+   "RateUs": {
+      "message": "Please Rate Us!"
+   },
+   "aria_shapes": {
+      "message": "Shapes"
+   },
+   "aria_tools": {
+      "message": "Tools"
+   },
+   "cmd_passthrough": {
+      "message": "Toggle click-through mode"
+   },
+   "cmd_toggle": {
+      "message": "Toggle Web Paint on the current page"
+   },
+   "context_1": {
+      "message": "Open in tab"
+   },
+   "context_2": {
+      "message": "Open in page"
+   },
+   "context_3": {
+      "message": "Open in window"
+   },
+   "context_4": {
+      "message": "Open in popup"
+   },
+   "hint_eraser": {
+      "message": "Drag across any stroke or shape to erase it."
+   },
+   "hint_select": {
+      "message": "Click any drawing to select it, then drag to move. Press \u003Cb>Delete\u003C/b> to remove it."
+   },
+   "msg_capture_error": {
+      "message": "Could not capture this page"
+   },
+   "msg_captured": {
+      "message": "Screenshot captured"
+   },
+   "msg_cleared": {
+      "message": "Canvas cleared"
+   },
+   "msg_export_error": {
+      "message": "Could not export the drawing"
+   },
+   "msg_exported": {
+      "message": "PNG exported"
+   },
+   "msg_help": {
+      "message": "Pick a tool, then draw on the page"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint cannot draw on this page"
+   },
+   "msg_nothing_clear": {
+      "message": "Nothing to clear"
+   },
+   "msg_onboard": {
+      "message": "Pick a tool and draw right on the page. Drag the toolbar's header to move it anywhere."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: click-through is on - press Alt+Shift+W or Esc to draw again"
+   },
+   "msg_saved": {
+      "message": "Drawing saved"
+   },
+   "shape_arrow": {
+      "message": "Arrow"
+   },
+   "shape_ellipse": {
+      "message": "Circle"
+   },
+   "shape_hexagon": {
+      "message": "Hexagon"
+   },
+   "shape_line": {
+      "message": "Line"
+   },
+   "shape_rect": {
+      "message": "Rectangle"
+   },
+   "shape_triangle": {
+      "message": "Triangle"
+   },
+   "text_14": {
+      "message": "Duplicate"
+   },
+   "text_15": {
+      "message": "Delete"
+   },
+   "text_16": {
+      "message": "Advanced"
+   },
+   "text_17": {
+      "message": "Canvas background"
+   },
+   "text_18": {
+      "message": "Save PNG"
+   },
+   "text_19": {
+      "message": "Print"
+   },
+   "text_2": {
+      "message": "Fill"
+   },
+   "text_20": {
+      "message": "Screenshot"
+   },
+   "text_21": {
+      "message": "Save drawing"
+   },
+   "text_22": {
+      "message": "Got it"
+   },
+   "text_4": {
+      "message": "Stroke"
+   },
+   "text_5": {
+      "message": "Shadow"
+   },
+   "text_color": {
+      "message": "Color"
+   },
+   "text_density": {
+      "message": "Density"
+   },
+   "text_offset": {
+      "message": "Offset"
+   },
+   "text_opacity": {
+      "message": "Opacity"
+   },
+   "text_placeholder": {
+      "message": "Type…"
+   },
+   "text_size": {
+      "message": "Size"
+   },
+   "text_spread": {
+      "message": "Spread"
+   },
+   "text_textcolor": {
+      "message": "Text color"
+   },
+   "title_1": {
+      "message": "Close"
+   },
+   "title_25": {
+      "message": "Clear All Drawings"
+   },
+   "title_3": {
+      "message": "Undo"
+   },
+   "title_35": {
+      "message": "Click through to the page (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Reset zoom"
+   },
+   "title_38": {
+      "message": "Minimize"
+   },
+   "title_4": {
+      "message": "Redo"
+   },
+   "title_custom_bg": {
+      "message": "Custom background"
+   },
+   "title_custom_color": {
+      "message": "Custom color"
+   },
+   "title_expand": {
+      "message": "Expand Web Paint"
+   },
+   "title_help": {
+      "message": "Help"
+   },
+   "title_nofill": {
+      "message": "No fill"
+   },
+   "title_transparent": {
+      "message": "Transparent"
+   },
+   "title_zoomin": {
+      "message": "Zoom in"
+   },
+   "title_zoomout": {
+      "message": "Zoom out"
+   },
+   "tool_draw": {
+      "message": "Pen"
+   },
+   "tool_eraser": {
+      "message": "Eraser"
+   },
+   "tool_select": {
+      "message": "Select & move"
+   },
+   "tool_shapes": {
+      "message": "Shapes"
+   },
+   "tool_spray": {
+      "message": "Spray"
+   },
+   "tool_text": {
+      "message": "Text"
+   }
+}

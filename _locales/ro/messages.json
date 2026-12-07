@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Desenați pe orice site web cu instrumente simple de desen, apoi imprimați rezultatul."
+   },
+   "AppName": {
+      "message": "Web Paint pentru Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Pagina principală"
+   },
+   "RateUs": {
+      "message": "Vă rugăm să ne evaluați!"
+   },
+   "aria_shapes": {
+      "message": "Forme"
+   },
+   "aria_tools": {
+      "message": "Instrumente"
+   },
+   "cmd_passthrough": {
+      "message": "Activare/dezactivare mod clic direct"
+   },
+   "cmd_toggle": {
+      "message": "Activare/dezactivare Web Paint pe pagina curentă"
+   },
+   "context_1": {
+      "message": "Deschideți în filă"
+   },
+   "context_2": {
+      "message": "Deschideți în pagină"
+   },
+   "context_3": {
+      "message": "Deschideți în fereastră"
+   },
+   "context_4": {
+      "message": "Deschideți în fereastră pop-up"
+   },
+   "hint_eraser": {
+      "message": "Trageți peste orice linie sau formă pentru a o șterge."
+   },
+   "hint_select": {
+      "message": "Faceți clic pe un desen pentru a-l selecta, apoi trageți-l pentru a-l muta. Apăsați \u003Cb>Delete\u003C/b> pentru a-l elimina."
+   },
+   "msg_capture_error": {
+      "message": "Nu s-a putut captura această pagină"
+   },
+   "msg_captured": {
+      "message": "Captură de ecran realizată"
+   },
+   "msg_cleared": {
+      "message": "Pânza a fost ștearsă"
+   },
+   "msg_export_error": {
+      "message": "Nu s-a putut exporta desenul"
+   },
+   "msg_exported": {
+      "message": "PNG exportat"
+   },
+   "msg_help": {
+      "message": "Alegeți un instrument, apoi desenați pe pagină"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint nu poate desena pe această pagină"
+   },
+   "msg_nothing_clear": {
+      "message": "Nu este nimic de șters"
+   },
+   "msg_onboard": {
+      "message": "Alegeți un instrument și desenați direct pe pagină. Trageți de antetul barei de instrumente pentru a o muta oriunde."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: modul clic direct este activ - apăsați Alt+Shift+W sau Esc pentru a desena din nou"
+   },
+   "msg_saved": {
+      "message": "Desen salvat"
+   },
+   "shape_arrow": {
+      "message": "Săgeată"
+   },
+   "shape_ellipse": {
+      "message": "Cerc"
+   },
+   "shape_hexagon": {
+      "message": "Hexagon"
+   },
+   "shape_line": {
+      "message": "Linie"
+   },
+   "shape_rect": {
+      "message": "Dreptunghi"
+   },
+   "shape_triangle": {
+      "message": "Triunghi"
+   },
+   "text_14": {
+      "message": "Duplicare"
+   },
+   "text_15": {
+      "message": "Ștergere"
+   },
+   "text_16": {
+      "message": "Avansat"
+   },
+   "text_17": {
+      "message": "Fundalul pânzei"
+   },
+   "text_18": {
+      "message": "Salvare PNG"
+   },
+   "text_19": {
+      "message": "Imprimare"
+   },
+   "text_2": {
+      "message": "Umplere"
+   },
+   "text_20": {
+      "message": "Captură de ecran"
+   },
+   "text_21": {
+      "message": "Salvare desen"
+   },
+   "text_22": {
+      "message": "Am înțeles"
+   },
+   "text_4": {
+      "message": "Contur"
+   },
+   "text_5": {
+      "message": "Umbră"
+   },
+   "text_color": {
+      "message": "Culoare"
+   },
+   "text_density": {
+      "message": "Densitate"
+   },
+   "text_offset": {
+      "message": "Decalaj"
+   },
+   "text_opacity": {
+      "message": "Opacitate"
+   },
+   "text_placeholder": {
+      "message": "Scrieți…"
+   },
+   "text_size": {
+      "message": "Mărime"
+   },
+   "text_spread": {
+      "message": "Rază"
+   },
+   "text_textcolor": {
+      "message": "Text"
+   },
+   "title_1": {
+      "message": "Închide"
+   },
+   "title_25": {
+      "message": "Ștergeți toate desenele"
+   },
+   "title_3": {
+      "message": "Anulare"
+   },
+   "title_35": {
+      "message": "Clic direct pe pagină (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Resetare zoom"
+   },
+   "title_38": {
+      "message": "Minimizare"
+   },
+   "title_4": {
+      "message": "Refacere"
+   },
+   "title_custom_bg": {
+      "message": "Fundal personalizat"
+   },
+   "title_custom_color": {
+      "message": "Culoare personalizată"
+   },
+   "title_expand": {
+      "message": "Extindere Web Paint"
+   },
+   "title_help": {
+      "message": "Ajutor"
+   },
+   "title_nofill": {
+      "message": "Fără umplere"
+   },
+   "title_transparent": {
+      "message": "Transparent"
+   },
+   "title_zoomin": {
+      "message": "Mărire"
+   },
+   "title_zoomout": {
+      "message": "Micșorare"
+   },
+   "tool_draw": {
+      "message": "Creion"
+   },
+   "tool_eraser": {
+      "message": "Radieră"
+   },
+   "tool_select": {
+      "message": "Selectare și mutare"
+   },
+   "tool_shapes": {
+      "message": "Forme"
+   },
+   "tool_spray": {
+      "message": "Spray"
+   },
+   "tool_text": {
+      "message": "Text"
+   }
+}

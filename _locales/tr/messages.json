@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Herhangi bir web sitesinde basit araçlarla çizim yapın, ardından sonucu yazdırın."
+   },
+   "AppName": {
+      "message": "Google Chrome™ için Web Paint"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Ana sayfa"
+   },
+   "RateUs": {
+      "message": "Lütfen bizi değerlendirin!"
+   },
+   "aria_shapes": {
+      "message": "Şekiller"
+   },
+   "aria_tools": {
+      "message": "Araçlar"
+   },
+   "cmd_passthrough": {
+      "message": "Tıklama geçirme modunu aç/kapat"
+   },
+   "cmd_toggle": {
+      "message": "Web Paint'i geçerli sayfada aç/kapat"
+   },
+   "context_1": {
+      "message": "Sekmede aç"
+   },
+   "context_2": {
+      "message": "Sayfada aç"
+   },
+   "context_3": {
+      "message": "Pencerede aç"
+   },
+   "context_4": {
+      "message": "Açılır pencerede aç"
+   },
+   "hint_eraser": {
+      "message": "Silmek için herhangi bir çizginin veya şeklin üzerinde sürükleyin."
+   },
+   "hint_select": {
+      "message": "Seçmek için herhangi bir çizime tıklayın, sonra taşımak için sürükleyin. Kaldırmak için \u003Cb>Delete\u003C/b> tuşuna basın."
+   },
+   "msg_capture_error": {
+      "message": "Bu sayfa yakalanamadı"
+   },
+   "msg_captured": {
+      "message": "Ekran görüntüsü alındı"
+   },
+   "msg_cleared": {
+      "message": "Tuval temizlendi"
+   },
+   "msg_export_error": {
+      "message": "Çizim dışa aktarılamadı"
+   },
+   "msg_exported": {
+      "message": "PNG dışa aktarıldı"
+   },
+   "msg_help": {
+      "message": "Bir araç seçin, sonra sayfaya çizin"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint bu sayfaya çizemiyor"
+   },
+   "msg_nothing_clear": {
+      "message": "Temizlenecek bir şey yok"
+   },
+   "msg_onboard": {
+      "message": "Bir araç seçin ve doğrudan sayfaya çizin. Araç çubuğunu istediğiniz yere taşımak için başlığından sürükleyin."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: tıklama geçirme açık - yeniden çizmek için Alt+Shift+W veya Esc tuşuna basın"
+   },
+   "msg_saved": {
+      "message": "Çizim kaydedildi"
+   },
+   "shape_arrow": {
+      "message": "Ok"
+   },
+   "shape_ellipse": {
+      "message": "Daire"
+   },
+   "shape_hexagon": {
+      "message": "Altıgen"
+   },
+   "shape_line": {
+      "message": "Çizgi"
+   },
+   "shape_rect": {
+      "message": "Dikdörtgen"
+   },
+   "shape_triangle": {
+      "message": "Üçgen"
+   },
+   "text_14": {
+      "message": "Çoğalt"
+   },
+   "text_15": {
+      "message": "Sil"
+   },
+   "text_16": {
+      "message": "Gelişmiş"
+   },
+   "text_17": {
+      "message": "Tuval arka planı"
+   },
+   "text_18": {
+      "message": "PNG kaydet"
+   },
+   "text_19": {
+      "message": "Yazdır"
+   },
+   "text_2": {
+      "message": "Dolgu"
+   },
+   "text_20": {
+      "message": "Ekran görüntüsü"
+   },
+   "text_21": {
+      "message": "Çizimi kaydet"
+   },
+   "text_22": {
+      "message": "Anladım"
+   },
+   "text_4": {
+      "message": "Çizgi"
+   },
+   "text_5": {
+      "message": "Gölge"
+   },
+   "text_color": {
+      "message": "Renk"
+   },
+   "text_density": {
+      "message": "Yoğunluk"
+   },
+   "text_offset": {
+      "message": "Kayma"
+   },
+   "text_opacity": {
+      "message": "Opaklık"
+   },
+   "text_placeholder": {
+      "message": "Yazın…"
+   },
+   "text_size": {
+      "message": "Boyut"
+   },
+   "text_spread": {
+      "message": "Yayılım"
+   },
+   "text_textcolor": {
+      "message": "Metin"
+   },
+   "title_1": {
+      "message": "Kapat"
+   },
+   "title_25": {
+      "message": "Tüm çizimleri temizle"
+   },
+   "title_3": {
+      "message": "Geri al"
+   },
+   "title_35": {
+      "message": "Tıklamaları sayfaya geçir (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Yakınlaştırmayı sıfırla"
+   },
+   "title_38": {
+      "message": "Küçült"
+   },
+   "title_4": {
+      "message": "Yeniden yap"
+   },
+   "title_custom_bg": {
+      "message": "Özel arka plan"
+   },
+   "title_custom_color": {
+      "message": "Özel renk"
+   },
+   "title_expand": {
+      "message": "Web Paint'i büyüt"
+   },
+   "title_help": {
+      "message": "Yardım"
+   },
+   "title_nofill": {
+      "message": "Dolgu yok"
+   },
+   "title_transparent": {
+      "message": "Saydam"
+   },
+   "title_zoomin": {
+      "message": "Yakınlaştır"
+   },
+   "title_zoomout": {
+      "message": "Uzaklaştır"
+   },
+   "tool_draw": {
+      "message": "Kalem"
+   },
+   "tool_eraser": {
+      "message": "Silgi"
+   },
+   "tool_select": {
+      "message": "Seç ve taşı"
+   },
+   "tool_shapes": {
+      "message": "Şekiller"
+   },
+   "tool_spray": {
+      "message": "Sprey"
+   },
+   "tool_text": {
+      "message": "Metin"
+   }
+}

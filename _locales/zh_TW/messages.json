@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "用簡單的繪圖工具在任何網頁上隨手塗畫，然後直接列印。"
+   },
+   "AppName": {
+      "message": "適用於 Google Chrome™ 的 Web Paint"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "首頁"
+   },
+   "RateUs": {
+      "message": "請為我們評分！"
+   },
+   "aria_shapes": {
+      "message": "圖形"
+   },
+   "aria_tools": {
+      "message": "工具"
+   },
+   "cmd_passthrough": {
+      "message": "切換點擊穿透模式"
+   },
+   "cmd_toggle": {
+      "message": "在目前頁面上開啟或關閉 Web Paint"
+   },
+   "context_1": {
+      "message": "在分頁中開啟"
+   },
+   "context_2": {
+      "message": "在頁面上開啟"
+   },
+   "context_3": {
+      "message": "在視窗中開啟"
+   },
+   "context_4": {
+      "message": "在彈出式視窗中開啟"
+   },
+   "hint_eraser": {
+      "message": "在任何線條或圖形上拖曳即可擦除。"
+   },
+   "hint_select": {
+      "message": "點按任一圖畫即可選取，接著拖曳來移動。按 \u003Cb>Delete\u003C/b> 鍵即可刪除。"
+   },
+   "msg_capture_error": {
+      "message": "無法擷取這個頁面"
+   },
+   "msg_captured": {
+      "message": "已擷取螢幕截圖"
+   },
+   "msg_cleared": {
+      "message": "已清除畫布"
+   },
+   "msg_export_error": {
+      "message": "無法匯出圖畫"
+   },
+   "msg_exported": {
+      "message": "已匯出 PNG"
+   },
+   "msg_help": {
+      "message": "選擇工具，然後在頁面上作畫"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint 無法在這個頁面上作畫"
+   },
+   "msg_nothing_clear": {
+      "message": "沒有可清除的內容"
+   },
+   "msg_onboard": {
+      "message": "選擇工具，直接在頁面上作畫。拖曳工具列頂端即可將它移到任何位置。"
+   },
+   "msg_passthrough": {
+      "message": "Web Paint：點擊穿透已開啟 - 按 Alt+Shift+W 或 Esc 繼續作畫"
+   },
+   "msg_saved": {
+      "message": "已儲存圖畫"
+   },
+   "shape_arrow": {
+      "message": "箭頭"
+   },
+   "shape_ellipse": {
+      "message": "圓形"
+   },
+   "shape_hexagon": {
+      "message": "六邊形"
+   },
+   "shape_line": {
+      "message": "直線"
+   },
+   "shape_rect": {
+      "message": "矩形"
+   },
+   "shape_triangle": {
+      "message": "三角形"
+   },
+   "text_14": {
+      "message": "複製"
+   },
+   "text_15": {
+      "message": "刪除"
+   },
+   "text_16": {
+      "message": "進階"
+   },
+   "text_17": {
+      "message": "畫布背景"
+   },
+   "text_18": {
+      "message": "儲存 PNG"
+   },
+   "text_19": {
+      "message": "列印"
+   },
+   "text_2": {
+      "message": "填滿"
+   },
+   "text_20": {
+      "message": "螢幕截圖"
+   },
+   "text_21": {
+      "message": "儲存圖畫"
+   },
+   "text_22": {
+      "message": "知道了"
+   },
+   "text_4": {
+      "message": "筆畫"
+   },
+   "text_5": {
+      "message": "陰影"
+   },
+   "text_color": {
+      "message": "顏色"
+   },
+   "text_density": {
+      "message": "密度"
+   },
+   "text_offset": {
+      "message": "偏移"
+   },
+   "text_opacity": {
+      "message": "不透明度"
+   },
+   "text_placeholder": {
+      "message": "輸入…"
+   },
+   "text_size": {
+      "message": "大小"
+   },
+   "text_spread": {
+      "message": "擴散"
+   },
+   "text_textcolor": {
+      "message": "文字顏色"
+   },
+   "title_1": {
+      "message": "關閉"
+   },
+   "title_25": {
+      "message": "清除所有圖畫"
+   },
+   "title_3": {
+      "message": "復原"
+   },
+   "title_35": {
+      "message": "點擊穿透至頁面 (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "重設縮放"
+   },
+   "title_38": {
+      "message": "最小化"
+   },
+   "title_4": {
+      "message": "重做"
+   },
+   "title_custom_bg": {
+      "message": "自訂背景"
+   },
+   "title_custom_color": {
+      "message": "自訂顏色"
+   },
+   "title_expand": {
+      "message": "展開 Web Paint"
+   },
+   "title_help": {
+      "message": "說明"
+   },
+   "title_nofill": {
+      "message": "無填滿"
+   },
+   "title_transparent": {
+      "message": "透明"
+   },
+   "title_zoomin": {
+      "message": "放大"
+   },
+   "title_zoomout": {
+      "message": "縮小"
+   },
+   "tool_draw": {
+      "message": "畫筆"
+   },
+   "tool_eraser": {
+      "message": "橡皮擦"
+   },
+   "tool_select": {
+      "message": "選取與移動"
+   },
+   "tool_shapes": {
+      "message": "圖形"
+   },
+   "tool_spray": {
+      "message": "噴槍"
+   },
+   "tool_text": {
+      "message": "文字"
+   }
+}

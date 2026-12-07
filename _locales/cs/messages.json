@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Kreslete na libovolné webové stránce jednoduchými nástroji a výsledek si rovnou vytiskněte."
+   },
+   "AppName": {
+      "message": "Web Paint pro Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Domovská stránka"
+   },
+   "RateUs": {
+      "message": "Ohodnoťte nás!"
+   },
+   "aria_shapes": {
+      "message": "Tvary"
+   },
+   "aria_tools": {
+      "message": "Nástroje"
+   },
+   "cmd_passthrough": {
+      "message": "Přepnout režim proklikávání"
+   },
+   "cmd_toggle": {
+      "message": "Zapnout nebo vypnout Web Paint na této stránce"
+   },
+   "context_1": {
+      "message": "Otevřít na kartě"
+   },
+   "context_2": {
+      "message": "Otevřít na stránce"
+   },
+   "context_3": {
+      "message": "Otevřít v okně"
+   },
+   "context_4": {
+      "message": "Otevřít ve vyskakovacím okně"
+   },
+   "hint_eraser": {
+      "message": "Přejeďte přes libovolnou čáru nebo tvar a vymažete ho."
+   },
+   "hint_select": {
+      "message": "Kliknutím na kresbu ji vyberete, tažením ji přesunete. Stisknutím \u003Cb>Delete\u003C/b> ji odstraníte."
+   },
+   "msg_capture_error": {
+      "message": "Tuto stránku nelze zachytit"
+   },
+   "msg_captured": {
+      "message": "Snímek obrazovky pořízen"
+   },
+   "msg_cleared": {
+      "message": "Plátno vymazáno"
+   },
+   "msg_export_error": {
+      "message": "Kresbu nelze exportovat"
+   },
+   "msg_exported": {
+      "message": "PNG exportováno"
+   },
+   "msg_help": {
+      "message": "Vyberte nástroj a kreslete na stránku"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint nemůže na této stránce kreslit"
+   },
+   "msg_nothing_clear": {
+      "message": "Není co mazat"
+   },
+   "msg_onboard": {
+      "message": "Vyberte nástroj a kreslete přímo na stránku. Tažením za záhlaví panelu ho přesunete kamkoli."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: proklikávání je zapnuté – stisknutím Alt+Shift+W nebo Esc se vrátíte ke kreslení"
+   },
+   "msg_saved": {
+      "message": "Kresba uložena"
+   },
+   "shape_arrow": {
+      "message": "Šipka"
+   },
+   "shape_ellipse": {
+      "message": "Kruh"
+   },
+   "shape_hexagon": {
+      "message": "Šestiúhelník"
+   },
+   "shape_line": {
+      "message": "Čára"
+   },
+   "shape_rect": {
+      "message": "Obdélník"
+   },
+   "shape_triangle": {
+      "message": "Trojúhelník"
+   },
+   "text_14": {
+      "message": "Duplikovat"
+   },
+   "text_15": {
+      "message": "Odstranit"
+   },
+   "text_16": {
+      "message": "Rozšířené"
+   },
+   "text_17": {
+      "message": "Pozadí plátna"
+   },
+   "text_18": {
+      "message": "Uložit PNG"
+   },
+   "text_19": {
+      "message": "Tisk"
+   },
+   "text_2": {
+      "message": "Výplň"
+   },
+   "text_20": {
+      "message": "Snímek obrazovky"
+   },
+   "text_21": {
+      "message": "Uložit kresbu"
+   },
+   "text_22": {
+      "message": "Rozumím"
+   },
+   "text_4": {
+      "message": "Obrys"
+   },
+   "text_5": {
+      "message": "Stín"
+   },
+   "text_color": {
+      "message": "Barva"
+   },
+   "text_density": {
+      "message": "Hustota"
+   },
+   "text_offset": {
+      "message": "Posun"
+   },
+   "text_opacity": {
+      "message": "Krytí"
+   },
+   "text_placeholder": {
+      "message": "Pište…"
+   },
+   "text_size": {
+      "message": "Velikost"
+   },
+   "text_spread": {
+      "message": "Rozptyl"
+   },
+   "text_textcolor": {
+      "message": "Barva textu"
+   },
+   "title_1": {
+      "message": "Zavřít"
+   },
+   "title_25": {
+      "message": "Vymazat všechny kresby"
+   },
+   "title_3": {
+      "message": "Zpět"
+   },
+   "title_35": {
+      "message": "Proklikávat na stránku (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Obnovit přiblížení"
+   },
+   "title_38": {
+      "message": "Minimalizovat"
+   },
+   "title_4": {
+      "message": "Znovu"
+   },
+   "title_custom_bg": {
+      "message": "Vlastní pozadí"
+   },
+   "title_custom_color": {
+      "message": "Vlastní barva"
+   },
+   "title_expand": {
+      "message": "Rozbalit Web Paint"
+   },
+   "title_help": {
+      "message": "Nápověda"
+   },
+   "title_nofill": {
+      "message": "Bez výplně"
+   },
+   "title_transparent": {
+      "message": "Průhledné"
+   },
+   "title_zoomin": {
+      "message": "Přiblížit"
+   },
+   "title_zoomout": {
+      "message": "Oddálit"
+   },
+   "tool_draw": {
+      "message": "Pero"
+   },
+   "tool_eraser": {
+      "message": "Guma"
+   },
+   "tool_select": {
+      "message": "Vybrat a přesunout"
+   },
+   "tool_shapes": {
+      "message": "Tvary"
+   },
+   "tool_spray": {
+      "message": "Sprej"
+   },
+   "tool_text": {
+      "message": "Text"
+   }
+}

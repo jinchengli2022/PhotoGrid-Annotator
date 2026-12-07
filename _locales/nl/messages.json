@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Teken met eenvoudige tekentools direct op elke website en druk het resultaat af."
+   },
+   "AppName": {
+      "message": "Web Paint voor Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Startpagina"
+   },
+   "RateUs": {
+      "message": "Beoordeel ons!"
+   },
+   "aria_shapes": {
+      "message": "Vormen"
+   },
+   "aria_tools": {
+      "message": "Tools"
+   },
+   "cmd_passthrough": {
+      "message": "Doorklikmodus in-/uitschakelen"
+   },
+   "cmd_toggle": {
+      "message": "Web Paint op de huidige pagina in-/uitschakelen"
+   },
+   "context_1": {
+      "message": "Openen in tabblad"
+   },
+   "context_2": {
+      "message": "Openen op pagina"
+   },
+   "context_3": {
+      "message": "Openen in venster"
+   },
+   "context_4": {
+      "message": "Openen in pop-up"
+   },
+   "hint_eraser": {
+      "message": "Sleep over een lijn of vorm om deze te wissen."
+   },
+   "hint_select": {
+      "message": "Klik op een tekening om deze te selecteren en sleep om te verplaatsen. Druk op \u003Cb>Delete\u003C/b> om deze te verwijderen."
+   },
+   "msg_capture_error": {
+      "message": "Kan deze pagina niet vastleggen"
+   },
+   "msg_captured": {
+      "message": "Screenshot gemaakt"
+   },
+   "msg_cleared": {
+      "message": "Canvas gewist"
+   },
+   "msg_export_error": {
+      "message": "Kan de tekening niet exporteren"
+   },
+   "msg_exported": {
+      "message": "PNG geëxporteerd"
+   },
+   "msg_help": {
+      "message": "Kies een tool en teken op de pagina"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint kan niet tekenen op deze pagina"
+   },
+   "msg_nothing_clear": {
+      "message": "Niets om te wissen"
+   },
+   "msg_onboard": {
+      "message": "Kies een tool en teken direct op de pagina. Sleep de titelbalk van de werkbalk om deze te verplaatsen."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: doorklikken staat aan - druk op Alt+Shift+W of Esc om weer te tekenen"
+   },
+   "msg_saved": {
+      "message": "Tekening opgeslagen"
+   },
+   "shape_arrow": {
+      "message": "Pijl"
+   },
+   "shape_ellipse": {
+      "message": "Cirkel"
+   },
+   "shape_hexagon": {
+      "message": "Zeshoek"
+   },
+   "shape_line": {
+      "message": "Lijn"
+   },
+   "shape_rect": {
+      "message": "Rechthoek"
+   },
+   "shape_triangle": {
+      "message": "Driehoek"
+   },
+   "text_14": {
+      "message": "Dupliceren"
+   },
+   "text_15": {
+      "message": "Verwijderen"
+   },
+   "text_16": {
+      "message": "Geavanceerd"
+   },
+   "text_17": {
+      "message": "Achtergrond"
+   },
+   "text_18": {
+      "message": "PNG opslaan"
+   },
+   "text_19": {
+      "message": "Afdrukken"
+   },
+   "text_2": {
+      "message": "Vulling"
+   },
+   "text_20": {
+      "message": "Screenshot"
+   },
+   "text_21": {
+      "message": "Tekening opslaan"
+   },
+   "text_22": {
+      "message": "Begrepen"
+   },
+   "text_4": {
+      "message": "Lijn"
+   },
+   "text_5": {
+      "message": "Schaduw"
+   },
+   "text_color": {
+      "message": "Kleur"
+   },
+   "text_density": {
+      "message": "Dichtheid"
+   },
+   "text_offset": {
+      "message": "Offset"
+   },
+   "text_opacity": {
+      "message": "Dekking"
+   },
+   "text_placeholder": {
+      "message": "Typ…"
+   },
+   "text_size": {
+      "message": "Grootte"
+   },
+   "text_spread": {
+      "message": "Spreiding"
+   },
+   "text_textcolor": {
+      "message": "Tekstkleur"
+   },
+   "title_1": {
+      "message": "Sluiten"
+   },
+   "title_25": {
+      "message": "Alle tekeningen wissen"
+   },
+   "title_3": {
+      "message": "Ongedaan maken"
+   },
+   "title_35": {
+      "message": "Doorklikken naar de pagina (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Zoom resetten"
+   },
+   "title_38": {
+      "message": "Minimaliseren"
+   },
+   "title_4": {
+      "message": "Opnieuw uitvoeren"
+   },
+   "title_custom_bg": {
+      "message": "Aangepaste achtergrond"
+   },
+   "title_custom_color": {
+      "message": "Aangepaste kleur"
+   },
+   "title_expand": {
+      "message": "Web Paint uitklappen"
+   },
+   "title_help": {
+      "message": "Help"
+   },
+   "title_nofill": {
+      "message": "Geen vulling"
+   },
+   "title_transparent": {
+      "message": "Transparant"
+   },
+   "title_zoomin": {
+      "message": "Inzoomen"
+   },
+   "title_zoomout": {
+      "message": "Uitzoomen"
+   },
+   "tool_draw": {
+      "message": "Pen"
+   },
+   "tool_eraser": {
+      "message": "Gum"
+   },
+   "tool_select": {
+      "message": "Selecteren & verplaatsen"
+   },
+   "tool_shapes": {
+      "message": "Vormen"
+   },
+   "tool_spray": {
+      "message": "Spuitbus"
+   },
+   "tool_text": {
+      "message": "Tekst"
+   }
+}

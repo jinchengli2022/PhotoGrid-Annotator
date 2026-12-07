@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Vẽ lên bất kỳ trang web nào bằng những công cụ vẽ đơn giản, rồi in kết quả ngay."
+   },
+   "AppName": {
+      "message": "Web Paint dành cho Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Trang chủ"
+   },
+   "RateUs": {
+      "message": "Hãy đánh giá chúng tôi!"
+   },
+   "aria_shapes": {
+      "message": "Hình khối"
+   },
+   "aria_tools": {
+      "message": "Công cụ"
+   },
+   "cmd_passthrough": {
+      "message": "Bật/tắt chế độ nhấp xuyên qua"
+   },
+   "cmd_toggle": {
+      "message": "Bật/tắt Web Paint trên trang hiện tại"
+   },
+   "context_1": {
+      "message": "Mở trong tab"
+   },
+   "context_2": {
+      "message": "Mở ngay trên trang"
+   },
+   "context_3": {
+      "message": "Mở trong cửa sổ"
+   },
+   "context_4": {
+      "message": "Mở trong cửa sổ bật lên"
+   },
+   "hint_eraser": {
+      "message": "Kéo qua nét vẽ hoặc hình khối bất kỳ để xóa."
+   },
+   "hint_select": {
+      "message": "Nhấp vào một hình vẽ để chọn, rồi kéo để di chuyển. Nhấn \u003Cb>Delete\u003C/b> để xóa."
+   },
+   "msg_capture_error": {
+      "message": "Không thể chụp trang này"
+   },
+   "msg_captured": {
+      "message": "Đã chụp ảnh màn hình"
+   },
+   "msg_cleared": {
+      "message": "Đã xóa vùng vẽ"
+   },
+   "msg_export_error": {
+      "message": "Không thể xuất hình vẽ"
+   },
+   "msg_exported": {
+      "message": "Đã xuất PNG"
+   },
+   "msg_help": {
+      "message": "Chọn một công cụ rồi vẽ lên trang"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint không thể vẽ trên trang này"
+   },
+   "msg_nothing_clear": {
+      "message": "Không có gì để xóa"
+   },
+   "msg_onboard": {
+      "message": "Chọn một công cụ và vẽ ngay trên trang. Kéo phần đầu thanh công cụ để di chuyển nó tới bất kỳ đâu."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: đã bật chế độ nhấp xuyên qua - nhấn Alt+Shift+W hoặc Esc để vẽ tiếp"
+   },
+   "msg_saved": {
+      "message": "Đã lưu hình vẽ"
+   },
+   "shape_arrow": {
+      "message": "Mũi tên"
+   },
+   "shape_ellipse": {
+      "message": "Hình tròn"
+   },
+   "shape_hexagon": {
+      "message": "Hình lục giác"
+   },
+   "shape_line": {
+      "message": "Đường thẳng"
+   },
+   "shape_rect": {
+      "message": "Hình chữ nhật"
+   },
+   "shape_triangle": {
+      "message": "Hình tam giác"
+   },
+   "text_14": {
+      "message": "Nhân bản"
+   },
+   "text_15": {
+      "message": "Xóa"
+   },
+   "text_16": {
+      "message": "Nâng cao"
+   },
+   "text_17": {
+      "message": "Nền vùng vẽ"
+   },
+   "text_18": {
+      "message": "Lưu PNG"
+   },
+   "text_19": {
+      "message": "In"
+   },
+   "text_2": {
+      "message": "Màu tô"
+   },
+   "text_20": {
+      "message": "Ảnh màn hình"
+   },
+   "text_21": {
+      "message": "Lưu hình vẽ"
+   },
+   "text_22": {
+      "message": "Đã hiểu"
+   },
+   "text_4": {
+      "message": "Nét vẽ"
+   },
+   "text_5": {
+      "message": "Bóng đổ"
+   },
+   "text_color": {
+      "message": "Màu"
+   },
+   "text_density": {
+      "message": "Mật độ"
+   },
+   "text_offset": {
+      "message": "Độ lệch"
+   },
+   "text_opacity": {
+      "message": "Độ mờ"
+   },
+   "text_placeholder": {
+      "message": "Nhập…"
+   },
+   "text_size": {
+      "message": "Kích cỡ"
+   },
+   "text_spread": {
+      "message": "Độ tỏa"
+   },
+   "text_textcolor": {
+      "message": "Màu chữ"
+   },
+   "title_1": {
+      "message": "Đóng"
+   },
+   "title_25": {
+      "message": "Xóa tất cả hình vẽ"
+   },
+   "title_3": {
+      "message": "Hoàn tác"
+   },
+   "title_35": {
+      "message": "Nhấp xuyên qua tới trang (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Đặt lại thu phóng"
+   },
+   "title_38": {
+      "message": "Thu gọn"
+   },
+   "title_4": {
+      "message": "Làm lại"
+   },
+   "title_custom_bg": {
+      "message": "Nền tùy chỉnh"
+   },
+   "title_custom_color": {
+      "message": "Màu tùy chỉnh"
+   },
+   "title_expand": {
+      "message": "Mở rộng Web Paint"
+   },
+   "title_help": {
+      "message": "Trợ giúp"
+   },
+   "title_nofill": {
+      "message": "Không tô"
+   },
+   "title_transparent": {
+      "message": "Trong suốt"
+   },
+   "title_zoomin": {
+      "message": "Phóng to"
+   },
+   "title_zoomout": {
+      "message": "Thu nhỏ"
+   },
+   "tool_draw": {
+      "message": "Bút"
+   },
+   "tool_eraser": {
+      "message": "Tẩy"
+   },
+   "tool_select": {
+      "message": "Chọn và di chuyển"
+   },
+   "tool_shapes": {
+      "message": "Hình khối"
+   },
+   "tool_spray": {
+      "message": "Bình xịt"
+   },
+   "tool_text": {
+      "message": "Văn bản"
+   }
+}

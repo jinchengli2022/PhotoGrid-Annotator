@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "ارسم على أي موقع ويب بأدوات رسم بسيطة، ثم اطبع النتيجة."
+   },
+   "AppName": {
+      "message": "Web Paint لـ Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "الصفحة الرئيسية"
+   },
+   "RateUs": {
+      "message": "قيّمنا من فضلك!"
+   },
+   "aria_shapes": {
+      "message": "الأشكال"
+   },
+   "aria_tools": {
+      "message": "الأدوات"
+   },
+   "cmd_passthrough": {
+      "message": "تبديل وضع تمرير النقر"
+   },
+   "cmd_toggle": {
+      "message": "تشغيل أو إيقاف Web Paint في الصفحة الحالية"
+   },
+   "context_1": {
+      "message": "فتح في علامة تبويب"
+   },
+   "context_2": {
+      "message": "فتح في الصفحة"
+   },
+   "context_3": {
+      "message": "فتح في نافذة"
+   },
+   "context_4": {
+      "message": "فتح في نافذة منبثقة"
+   },
+   "hint_eraser": {
+      "message": "اسحب فوق أي خط أو شكل لمسحه."
+   },
+   "hint_select": {
+      "message": "انقر على أي رسم لتحديده، ثم اسحبه لتحريكه. اضغط \u003Cb>Delete\u003C/b> لحذفه."
+   },
+   "msg_capture_error": {
+      "message": "تعذر التقاط هذه الصفحة"
+   },
+   "msg_captured": {
+      "message": "تم التقاط لقطة الشاشة"
+   },
+   "msg_cleared": {
+      "message": "تم مسح اللوحة"
+   },
+   "msg_export_error": {
+      "message": "تعذر تصدير الرسم"
+   },
+   "msg_exported": {
+      "message": "تم تصدير PNG"
+   },
+   "msg_help": {
+      "message": "اختر أداة ثم ارسم على الصفحة"
+   },
+   "msg_inject_error": {
+      "message": "لا يمكن لـ Web Paint الرسم على هذه الصفحة"
+   },
+   "msg_nothing_clear": {
+      "message": "لا يوجد ما تمسحه"
+   },
+   "msg_onboard": {
+      "message": "اختر أداة وارسم مباشرة على الصفحة. اسحب رأس شريط الأدوات لنقله إلى أي مكان."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: تمرير النقر مفعّل - اضغط Alt+Shift+W أو Esc للرسم مجددًا"
+   },
+   "msg_saved": {
+      "message": "تم حفظ الرسم"
+   },
+   "shape_arrow": {
+      "message": "سهم"
+   },
+   "shape_ellipse": {
+      "message": "دائرة"
+   },
+   "shape_hexagon": {
+      "message": "سداسي"
+   },
+   "shape_line": {
+      "message": "خط"
+   },
+   "shape_rect": {
+      "message": "مستطيل"
+   },
+   "shape_triangle": {
+      "message": "مثلث"
+   },
+   "text_14": {
+      "message": "تكرار"
+   },
+   "text_15": {
+      "message": "حذف"
+   },
+   "text_16": {
+      "message": "متقدم"
+   },
+   "text_17": {
+      "message": "خلفية اللوحة"
+   },
+   "text_18": {
+      "message": "حفظ PNG"
+   },
+   "text_19": {
+      "message": "طباعة"
+   },
+   "text_2": {
+      "message": "ملء"
+   },
+   "text_20": {
+      "message": "لقطة شاشة"
+   },
+   "text_21": {
+      "message": "حفظ الرسم"
+   },
+   "text_22": {
+      "message": "حسنًا"
+   },
+   "text_4": {
+      "message": "حد"
+   },
+   "text_5": {
+      "message": "ظل"
+   },
+   "text_color": {
+      "message": "اللون"
+   },
+   "text_density": {
+      "message": "الكثافة"
+   },
+   "text_offset": {
+      "message": "الإزاحة"
+   },
+   "text_opacity": {
+      "message": "العتامة"
+   },
+   "text_placeholder": {
+      "message": "اكتب…"
+   },
+   "text_size": {
+      "message": "الحجم"
+   },
+   "text_spread": {
+      "message": "المدى"
+   },
+   "text_textcolor": {
+      "message": "لون النص"
+   },
+   "title_1": {
+      "message": "إغلاق"
+   },
+   "title_25": {
+      "message": "مسح كل الرسومات"
+   },
+   "title_3": {
+      "message": "تراجع"
+   },
+   "title_35": {
+      "message": "تمرير النقر إلى الصفحة (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "إعادة تعيين التكبير"
+   },
+   "title_38": {
+      "message": "طي"
+   },
+   "title_4": {
+      "message": "إعادة"
+   },
+   "title_custom_bg": {
+      "message": "خلفية مخصصة"
+   },
+   "title_custom_color": {
+      "message": "لون مخصص"
+   },
+   "title_expand": {
+      "message": "توسيع Web Paint"
+   },
+   "title_help": {
+      "message": "مساعدة"
+   },
+   "title_nofill": {
+      "message": "بدون ملء"
+   },
+   "title_transparent": {
+      "message": "شفاف"
+   },
+   "title_zoomin": {
+      "message": "تكبير"
+   },
+   "title_zoomout": {
+      "message": "تصغير"
+   },
+   "tool_draw": {
+      "message": "قلم"
+   },
+   "tool_eraser": {
+      "message": "ممحاة"
+   },
+   "tool_select": {
+      "message": "تحديد وتحريك"
+   },
+   "tool_shapes": {
+      "message": "أشكال"
+   },
+   "tool_spray": {
+      "message": "بخاخ"
+   },
+   "tool_text": {
+      "message": "نص"
+   }
+}

@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "วาดบนเว็บไซต์ไหนก็ได้ด้วยเครื่องมือวาดง่ายๆ แล้วสั่งพิมพ์ผลงานได้ทันที"
+   },
+   "AppName": {
+      "message": "Web Paint สำหรับ Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "หน้าแรก"
+   },
+   "RateUs": {
+      "message": "ให้คะแนนเราหน่อย!"
+   },
+   "aria_shapes": {
+      "message": "รูปทรง"
+   },
+   "aria_tools": {
+      "message": "เครื่องมือ"
+   },
+   "cmd_passthrough": {
+      "message": "สลับโหมดคลิกทะลุ"
+   },
+   "cmd_toggle": {
+      "message": "เปิดหรือปิด Web Paint ในหน้าปัจจุบัน"
+   },
+   "context_1": {
+      "message": "เปิดในแท็บ"
+   },
+   "context_2": {
+      "message": "เปิดบนหน้าเว็บ"
+   },
+   "context_3": {
+      "message": "เปิดในหน้าต่าง"
+   },
+   "context_4": {
+      "message": "เปิดในป๊อปอัป"
+   },
+   "hint_eraser": {
+      "message": "ลากผ่านเส้นหรือรูปทรงที่ต้องการลบ"
+   },
+   "hint_select": {
+      "message": "คลิกภาพวาดเพื่อเลือก แล้วลากเพื่อย้าย กด \u003Cb>Delete\u003C/b> เพื่อลบออก"
+   },
+   "msg_capture_error": {
+      "message": "จับภาพหน้านี้ไม่ได้"
+   },
+   "msg_captured": {
+      "message": "จับภาพหน้าจอแล้ว"
+   },
+   "msg_cleared": {
+      "message": "ล้างผืนผ้าใบแล้ว"
+   },
+   "msg_export_error": {
+      "message": "ส่งออกภาพวาดไม่ได้"
+   },
+   "msg_exported": {
+      "message": "ส่งออก PNG แล้ว"
+   },
+   "msg_help": {
+      "message": "เลือกเครื่องมือ แล้ววาดบนหน้าเว็บ"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint วาดบนหน้านี้ไม่ได้"
+   },
+   "msg_nothing_clear": {
+      "message": "ไม่มีอะไรให้ล้าง"
+   },
+   "msg_onboard": {
+      "message": "เลือกเครื่องมือแล้ววาดบนหน้าเว็บได้เลย ลากส่วนหัวของแถบเครื่องมือเพื่อย้ายไปไว้ตรงไหนก็ได้"
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: เปิดโหมดคลิกทะลุแล้ว - กด Alt+Shift+W หรือ Esc เพื่อกลับไปวาด"
+   },
+   "msg_saved": {
+      "message": "บันทึกภาพวาดแล้ว"
+   },
+   "shape_arrow": {
+      "message": "ลูกศร"
+   },
+   "shape_ellipse": {
+      "message": "วงกลม"
+   },
+   "shape_hexagon": {
+      "message": "หกเหลี่ยม"
+   },
+   "shape_line": {
+      "message": "เส้นตรง"
+   },
+   "shape_rect": {
+      "message": "สี่เหลี่ยม"
+   },
+   "shape_triangle": {
+      "message": "สามเหลี่ยม"
+   },
+   "text_14": {
+      "message": "ทำสำเนา"
+   },
+   "text_15": {
+      "message": "ลบ"
+   },
+   "text_16": {
+      "message": "ขั้นสูง"
+   },
+   "text_17": {
+      "message": "พื้นหลังผืนผ้าใบ"
+   },
+   "text_18": {
+      "message": "บันทึก PNG"
+   },
+   "text_19": {
+      "message": "พิมพ์"
+   },
+   "text_2": {
+      "message": "เติมสี"
+   },
+   "text_20": {
+      "message": "ภาพหน้าจอ"
+   },
+   "text_21": {
+      "message": "บันทึกภาพวาด"
+   },
+   "text_22": {
+      "message": "เข้าใจแล้ว"
+   },
+   "text_4": {
+      "message": "เส้น"
+   },
+   "text_5": {
+      "message": "เงา"
+   },
+   "text_color": {
+      "message": "สี"
+   },
+   "text_density": {
+      "message": "หนาแน่น"
+   },
+   "text_offset": {
+      "message": "ระยะ"
+   },
+   "text_opacity": {
+      "message": "ความทึบ"
+   },
+   "text_placeholder": {
+      "message": "พิมพ์…"
+   },
+   "text_size": {
+      "message": "ขนาด"
+   },
+   "text_spread": {
+      "message": "รัศมี"
+   },
+   "text_textcolor": {
+      "message": "สีข้อความ"
+   },
+   "title_1": {
+      "message": "ปิด"
+   },
+   "title_25": {
+      "message": "ล้างภาพวาดทั้งหมด"
+   },
+   "title_3": {
+      "message": "เลิกทำ"
+   },
+   "title_35": {
+      "message": "คลิกทะลุไปยังหน้าเว็บ (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "รีเซ็ตการซูม"
+   },
+   "title_38": {
+      "message": "ย่อ"
+   },
+   "title_4": {
+      "message": "ทำซ้ำ"
+   },
+   "title_custom_bg": {
+      "message": "พื้นหลังกำหนดเอง"
+   },
+   "title_custom_color": {
+      "message": "สีกำหนดเอง"
+   },
+   "title_expand": {
+      "message": "ขยาย Web Paint"
+   },
+   "title_help": {
+      "message": "ความช่วยเหลือ"
+   },
+   "title_nofill": {
+      "message": "ไม่เติมสี"
+   },
+   "title_transparent": {
+      "message": "โปร่งใส"
+   },
+   "title_zoomin": {
+      "message": "ซูมเข้า"
+   },
+   "title_zoomout": {
+      "message": "ซูมออก"
+   },
+   "tool_draw": {
+      "message": "ปากกา"
+   },
+   "tool_eraser": {
+      "message": "ยางลบ"
+   },
+   "tool_select": {
+      "message": "เลือกและย้าย"
+   },
+   "tool_shapes": {
+      "message": "รูปทรง"
+   },
+   "tool_spray": {
+      "message": "สเปรย์"
+   },
+   "tool_text": {
+      "message": "ข้อความ"
+   }
+}

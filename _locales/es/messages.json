@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Dibuja directamente en cualquier sitio web con herramientas sencillas y luego imprime el resultado."
+   },
+   "AppName": {
+      "message": "Web Paint para Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Página principal"
+   },
+   "RateUs": {
+      "message": "¡Valóranos!"
+   },
+   "aria_shapes": {
+      "message": "Formas"
+   },
+   "aria_tools": {
+      "message": "Herramientas"
+   },
+   "cmd_passthrough": {
+      "message": "Activar/desactivar el clic a través"
+   },
+   "cmd_toggle": {
+      "message": "Activar/desactivar Web Paint en la página actual"
+   },
+   "context_1": {
+      "message": "Abrir en pestaña"
+   },
+   "context_2": {
+      "message": "Abrir en la página"
+   },
+   "context_3": {
+      "message": "Abrir en ventana"
+   },
+   "context_4": {
+      "message": "Abrir en ventana emergente"
+   },
+   "hint_eraser": {
+      "message": "Arrastra sobre cualquier trazo o forma para borrarlo."
+   },
+   "hint_select": {
+      "message": "Haz clic en un dibujo para seleccionarlo y arrástralo para moverlo. Pulsa \u003Cb>Supr\u003C/b> para eliminarlo."
+   },
+   "msg_capture_error": {
+      "message": "No se pudo capturar esta página"
+   },
+   "msg_captured": {
+      "message": "Captura de pantalla realizada"
+   },
+   "msg_cleared": {
+      "message": "Lienzo borrado"
+   },
+   "msg_export_error": {
+      "message": "No se pudo exportar el dibujo"
+   },
+   "msg_exported": {
+      "message": "PNG exportado"
+   },
+   "msg_help": {
+      "message": "Elige una herramienta y dibuja en la página"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint no puede dibujar en esta página"
+   },
+   "msg_nothing_clear": {
+      "message": "No hay nada que borrar"
+   },
+   "msg_onboard": {
+      "message": "Elige una herramienta y dibuja directamente en la página. Arrastra la cabecera de la barra de herramientas para moverla."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: el clic a través está activado - pulsa Alt+Shift+W o Esc para volver a dibujar"
+   },
+   "msg_saved": {
+      "message": "Dibujo guardado"
+   },
+   "shape_arrow": {
+      "message": "Flecha"
+   },
+   "shape_ellipse": {
+      "message": "Círculo"
+   },
+   "shape_hexagon": {
+      "message": "Hexágono"
+   },
+   "shape_line": {
+      "message": "Línea"
+   },
+   "shape_rect": {
+      "message": "Rectángulo"
+   },
+   "shape_triangle": {
+      "message": "Triángulo"
+   },
+   "text_14": {
+      "message": "Duplicar"
+   },
+   "text_15": {
+      "message": "Eliminar"
+   },
+   "text_16": {
+      "message": "Avanzado"
+   },
+   "text_17": {
+      "message": "Fondo del lienzo"
+   },
+   "text_18": {
+      "message": "Guardar PNG"
+   },
+   "text_19": {
+      "message": "Imprimir"
+   },
+   "text_2": {
+      "message": "Relleno"
+   },
+   "text_20": {
+      "message": "Captura"
+   },
+   "text_21": {
+      "message": "Guardar dibujo"
+   },
+   "text_22": {
+      "message": "Entendido"
+   },
+   "text_4": {
+      "message": "Trazo"
+   },
+   "text_5": {
+      "message": "Sombra"
+   },
+   "text_color": {
+      "message": "Color"
+   },
+   "text_density": {
+      "message": "Densidad"
+   },
+   "text_offset": {
+      "message": "Desfase"
+   },
+   "text_opacity": {
+      "message": "Opacidad"
+   },
+   "text_placeholder": {
+      "message": "Escribe…"
+   },
+   "text_size": {
+      "message": "Tamaño"
+   },
+   "text_spread": {
+      "message": "Alcance"
+   },
+   "text_textcolor": {
+      "message": "Texto"
+   },
+   "title_1": {
+      "message": "Cerrar"
+   },
+   "title_25": {
+      "message": "Borrar todos los dibujos"
+   },
+   "title_3": {
+      "message": "Deshacer"
+   },
+   "title_35": {
+      "message": "Hacer clic a través en la página (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Restablecer zoom"
+   },
+   "title_38": {
+      "message": "Minimizar"
+   },
+   "title_4": {
+      "message": "Rehacer"
+   },
+   "title_custom_bg": {
+      "message": "Fondo personalizado"
+   },
+   "title_custom_color": {
+      "message": "Color personalizado"
+   },
+   "title_expand": {
+      "message": "Expandir Web Paint"
+   },
+   "title_help": {
+      "message": "Ayuda"
+   },
+   "title_nofill": {
+      "message": "Sin relleno"
+   },
+   "title_transparent": {
+      "message": "Transparente"
+   },
+   "title_zoomin": {
+      "message": "Acercar"
+   },
+   "title_zoomout": {
+      "message": "Alejar"
+   },
+   "tool_draw": {
+      "message": "Lápiz"
+   },
+   "tool_eraser": {
+      "message": "Borrador"
+   },
+   "tool_select": {
+      "message": "Seleccionar y mover"
+   },
+   "tool_shapes": {
+      "message": "Formas"
+   },
+   "tool_spray": {
+      "message": "Aerógrafo"
+   },
+   "tool_text": {
+      "message": "Texto"
+   }
+}

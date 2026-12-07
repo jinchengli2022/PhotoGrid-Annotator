@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Rita direkt på vilken webbplats som helst med enkla ritverktyg och skriv ut resultatet."
+   },
+   "AppName": {
+      "message": "Web Paint för Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Hemsida"
+   },
+   "RateUs": {
+      "message": "Betygsätt oss gärna!"
+   },
+   "aria_shapes": {
+      "message": "Figurer"
+   },
+   "aria_tools": {
+      "message": "Verktyg"
+   },
+   "cmd_passthrough": {
+      "message": "Slå av/på genomklick"
+   },
+   "cmd_toggle": {
+      "message": "Slå av/på Web Paint på den aktuella sidan"
+   },
+   "context_1": {
+      "message": "Öppna i flik"
+   },
+   "context_2": {
+      "message": "Öppna på sidan"
+   },
+   "context_3": {
+      "message": "Öppna i fönster"
+   },
+   "context_4": {
+      "message": "Öppna i popup"
+   },
+   "hint_eraser": {
+      "message": "Dra över ett streck eller en figur för att radera den."
+   },
+   "hint_select": {
+      "message": "Klicka på en ritning för att markera den och dra för att flytta den. Tryck på \u003Cb>Delete\u003C/b> för att ta bort den."
+   },
+   "msg_capture_error": {
+      "message": "Det gick inte att ta en skärmbild av sidan"
+   },
+   "msg_captured": {
+      "message": "Skärmbild tagen"
+   },
+   "msg_cleared": {
+      "message": "Ritytan har rensats"
+   },
+   "msg_export_error": {
+      "message": "Det gick inte att exportera ritningen"
+   },
+   "msg_exported": {
+      "message": "PNG exporterad"
+   },
+   "msg_help": {
+      "message": "Välj ett verktyg och rita på sidan"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint kan inte rita på den här sidan"
+   },
+   "msg_nothing_clear": {
+      "message": "Inget att rensa"
+   },
+   "msg_onboard": {
+      "message": "Välj ett verktyg och rita direkt på sidan. Dra i verktygsfältets överkant för att flytta det vart du vill."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: genomklick är på – tryck Alt+Shift+W eller Esc för att rita igen"
+   },
+   "msg_saved": {
+      "message": "Ritningen har sparats"
+   },
+   "shape_arrow": {
+      "message": "Pil"
+   },
+   "shape_ellipse": {
+      "message": "Cirkel"
+   },
+   "shape_hexagon": {
+      "message": "Sexhörning"
+   },
+   "shape_line": {
+      "message": "Linje"
+   },
+   "shape_rect": {
+      "message": "Rektangel"
+   },
+   "shape_triangle": {
+      "message": "Triangel"
+   },
+   "text_14": {
+      "message": "Duplicera"
+   },
+   "text_15": {
+      "message": "Ta bort"
+   },
+   "text_16": {
+      "message": "Avancerat"
+   },
+   "text_17": {
+      "message": "Ritytans bakgrund"
+   },
+   "text_18": {
+      "message": "Spara PNG"
+   },
+   "text_19": {
+      "message": "Skriv ut"
+   },
+   "text_2": {
+      "message": "Fyllning"
+   },
+   "text_20": {
+      "message": "Skärmbild"
+   },
+   "text_21": {
+      "message": "Spara ritning"
+   },
+   "text_22": {
+      "message": "Uppfattat"
+   },
+   "text_4": {
+      "message": "Streck"
+   },
+   "text_5": {
+      "message": "Skugga"
+   },
+   "text_color": {
+      "message": "Färg"
+   },
+   "text_density": {
+      "message": "Täthet"
+   },
+   "text_offset": {
+      "message": "Avstånd"
+   },
+   "text_opacity": {
+      "message": "Opacitet"
+   },
+   "text_placeholder": {
+      "message": "Skriv…"
+   },
+   "text_size": {
+      "message": "Storlek"
+   },
+   "text_spread": {
+      "message": "Spridning"
+   },
+   "text_textcolor": {
+      "message": "Textfärg"
+   },
+   "title_1": {
+      "message": "Stäng"
+   },
+   "title_25": {
+      "message": "Rensa alla ritningar"
+   },
+   "title_3": {
+      "message": "Ångra"
+   },
+   "title_35": {
+      "message": "Klicka igenom till sidan (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Återställ zoom"
+   },
+   "title_38": {
+      "message": "Minimera"
+   },
+   "title_4": {
+      "message": "Gör om"
+   },
+   "title_custom_bg": {
+      "message": "Egen bakgrund"
+   },
+   "title_custom_color": {
+      "message": "Egen färg"
+   },
+   "title_expand": {
+      "message": "Fäll ut Web Paint"
+   },
+   "title_help": {
+      "message": "Hjälp"
+   },
+   "title_nofill": {
+      "message": "Ingen fyllning"
+   },
+   "title_transparent": {
+      "message": "Transparent"
+   },
+   "title_zoomin": {
+      "message": "Zooma in"
+   },
+   "title_zoomout": {
+      "message": "Zooma ut"
+   },
+   "tool_draw": {
+      "message": "Penna"
+   },
+   "tool_eraser": {
+      "message": "Suddgummi"
+   },
+   "tool_select": {
+      "message": "Markera och flytta"
+   },
+   "tool_shapes": {
+      "message": "Figurer"
+   },
+   "tool_spray": {
+      "message": "Spray"
+   },
+   "tool_text": {
+      "message": "Text"
+   }
+}

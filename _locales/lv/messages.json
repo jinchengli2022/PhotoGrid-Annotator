@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Zīmējiet tieši jebkurā vietnē ar vienkāršiem zīmēšanas rīkiem un izdrukājiet rezultātu."
+   },
+   "AppName": {
+      "message": "Web Paint pārlūkam Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Mājaslapa"
+   },
+   "RateUs": {
+      "message": "Novērtējiet mūs!"
+   },
+   "aria_shapes": {
+      "message": "Figūras"
+   },
+   "aria_tools": {
+      "message": "Rīki"
+   },
+   "cmd_passthrough": {
+      "message": "Ieslēgt vai izslēgt caurklikšķināšanu"
+   },
+   "cmd_toggle": {
+      "message": "Ieslēgt vai izslēgt Web Paint pašreizējā lapā"
+   },
+   "context_1": {
+      "message": "Atvērt cilnē"
+   },
+   "context_2": {
+      "message": "Atvērt lapā"
+   },
+   "context_3": {
+      "message": "Atvērt logā"
+   },
+   "context_4": {
+      "message": "Atvērt uznirstošajā logā"
+   },
+   "hint_eraser": {
+      "message": "Velciet pāri līnijai vai figūrai, lai to izdzēstu."
+   },
+   "hint_select": {
+      "message": "Noklikšķiniet uz zīmējuma, lai to atlasītu, un velciet, lai to pārvietotu. Nospiediet \u003Cb>Delete\u003C/b>, lai to noņemtu."
+   },
+   "msg_capture_error": {
+      "message": "Neizdevās uzņemt šīs lapas ekrānuzņēmumu"
+   },
+   "msg_captured": {
+      "message": "Ekrānuzņēmums uzņemts"
+   },
+   "msg_cleared": {
+      "message": "Audekls notīrīts"
+   },
+   "msg_export_error": {
+      "message": "Neizdevās eksportēt zīmējumu"
+   },
+   "msg_exported": {
+      "message": "PNG eksportēts"
+   },
+   "msg_help": {
+      "message": "Izvēlieties rīku un zīmējiet lapā"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint nevar zīmēt šajā lapā"
+   },
+   "msg_nothing_clear": {
+      "message": "Nav ko notīrīt"
+   },
+   "msg_onboard": {
+      "message": "Izvēlieties rīku un zīmējiet tieši lapā. Velciet rīkjoslas galveni, lai to pārvietotu, kur vēlaties."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: caurklikšķināšana ir ieslēgta – nospiediet Alt+Shift+W vai Esc, lai atkal zīmētu"
+   },
+   "msg_saved": {
+      "message": "Zīmējums saglabāts"
+   },
+   "shape_arrow": {
+      "message": "Bulta"
+   },
+   "shape_ellipse": {
+      "message": "Aplis"
+   },
+   "shape_hexagon": {
+      "message": "Sešstūris"
+   },
+   "shape_line": {
+      "message": "Līnija"
+   },
+   "shape_rect": {
+      "message": "Taisnstūris"
+   },
+   "shape_triangle": {
+      "message": "Trīsstūris"
+   },
+   "text_14": {
+      "message": "Dublēt"
+   },
+   "text_15": {
+      "message": "Dzēst"
+   },
+   "text_16": {
+      "message": "Papildu"
+   },
+   "text_17": {
+      "message": "Audekla fons"
+   },
+   "text_18": {
+      "message": "Saglabāt PNG"
+   },
+   "text_19": {
+      "message": "Drukāt"
+   },
+   "text_2": {
+      "message": "Pildījums"
+   },
+   "text_20": {
+      "message": "Ekrānuzņēmums"
+   },
+   "text_21": {
+      "message": "Saglabāt zīmējumu"
+   },
+   "text_22": {
+      "message": "Sapratu"
+   },
+   "text_4": {
+      "message": "Līnija"
+   },
+   "text_5": {
+      "message": "Ēna"
+   },
+   "text_color": {
+      "message": "Krāsa"
+   },
+   "text_density": {
+      "message": "Blīvums"
+   },
+   "text_offset": {
+      "message": "Nobīde"
+   },
+   "text_opacity": {
+      "message": "Segums"
+   },
+   "text_placeholder": {
+      "message": "Rakstiet…"
+   },
+   "text_size": {
+      "message": "Izmērs"
+   },
+   "text_spread": {
+      "message": "Izkliede"
+   },
+   "text_textcolor": {
+      "message": "Teksta krāsa"
+   },
+   "title_1": {
+      "message": "Aizvērt"
+   },
+   "title_25": {
+      "message": "Notīrīt visus zīmējumus"
+   },
+   "title_3": {
+      "message": "Atsaukt"
+   },
+   "title_35": {
+      "message": "Klikšķināt cauri lapai (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Atiestatīt tālummaiņu"
+   },
+   "title_38": {
+      "message": "Minimizēt"
+   },
+   "title_4": {
+      "message": "Atkārtot"
+   },
+   "title_custom_bg": {
+      "message": "Pielāgots fons"
+   },
+   "title_custom_color": {
+      "message": "Pielāgota krāsa"
+   },
+   "title_expand": {
+      "message": "Izvērst Web Paint"
+   },
+   "title_help": {
+      "message": "Palīdzība"
+   },
+   "title_nofill": {
+      "message": "Bez aizpildījuma"
+   },
+   "title_transparent": {
+      "message": "Caurspīdīgs"
+   },
+   "title_zoomin": {
+      "message": "Tuvināt"
+   },
+   "title_zoomout": {
+      "message": "Tālināt"
+   },
+   "tool_draw": {
+      "message": "Pildspalva"
+   },
+   "tool_eraser": {
+      "message": "Dzēšgumija"
+   },
+   "tool_select": {
+      "message": "Atlasīt un pārvietot"
+   },
+   "tool_shapes": {
+      "message": "Figūras"
+   },
+   "tool_spray": {
+      "message": "Izsmidzinātājs"
+   },
+   "tool_text": {
+      "message": "Teksts"
+   }
+}

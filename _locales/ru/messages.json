@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Рисуйте на любом сайте простыми инструментами и сразу распечатывайте результат."
+   },
+   "AppName": {
+      "message": "Web Paint для Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Домашняя страница"
+   },
+   "RateUs": {
+      "message": "Пожалуйста, оцените нас!"
+   },
+   "aria_shapes": {
+      "message": "Фигуры"
+   },
+   "aria_tools": {
+      "message": "Инструменты"
+   },
+   "cmd_passthrough": {
+      "message": "Включить или выключить сквозные клики"
+   },
+   "cmd_toggle": {
+      "message": "Включить или выключить Web Paint на текущей странице"
+   },
+   "context_1": {
+      "message": "Открыть во вкладке"
+   },
+   "context_2": {
+      "message": "Открыть на странице"
+   },
+   "context_3": {
+      "message": "Открыть в окне"
+   },
+   "context_4": {
+      "message": "Открыть во всплывающем окне"
+   },
+   "hint_eraser": {
+      "message": "Проведите по любой линии или фигуре, чтобы стереть её."
+   },
+   "hint_select": {
+      "message": "Нажмите на рисунок, чтобы выбрать его, затем перетащите. Нажмите \u003Cb>Delete\u003C/b>, чтобы удалить его."
+   },
+   "msg_capture_error": {
+      "message": "Не удалось сделать снимок этой страницы"
+   },
+   "msg_captured": {
+      "message": "Снимок экрана сделан"
+   },
+   "msg_cleared": {
+      "message": "Холст очищен"
+   },
+   "msg_export_error": {
+      "message": "Не удалось экспортировать рисунок"
+   },
+   "msg_exported": {
+      "message": "PNG экспортирован"
+   },
+   "msg_help": {
+      "message": "Выберите инструмент и рисуйте на странице"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint не может рисовать на этой странице"
+   },
+   "msg_nothing_clear": {
+      "message": "Нечего очищать"
+   },
+   "msg_onboard": {
+      "message": "Выберите инструмент и рисуйте прямо на странице. Перетащите заголовок панели, чтобы переместить её куда угодно."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: сквозные клики включены – нажмите Alt+Shift+W или Esc, чтобы снова рисовать"
+   },
+   "msg_saved": {
+      "message": "Рисунок сохранён"
+   },
+   "shape_arrow": {
+      "message": "Стрелка"
+   },
+   "shape_ellipse": {
+      "message": "Круг"
+   },
+   "shape_hexagon": {
+      "message": "Шестиугольник"
+   },
+   "shape_line": {
+      "message": "Линия"
+   },
+   "shape_rect": {
+      "message": "Прямоугольник"
+   },
+   "shape_triangle": {
+      "message": "Треугольник"
+   },
+   "text_14": {
+      "message": "Дублировать"
+   },
+   "text_15": {
+      "message": "Удалить"
+   },
+   "text_16": {
+      "message": "Дополнительно"
+   },
+   "text_17": {
+      "message": "Фон холста"
+   },
+   "text_18": {
+      "message": "Сохранить PNG"
+   },
+   "text_19": {
+      "message": "Печать"
+   },
+   "text_2": {
+      "message": "Заливка"
+   },
+   "text_20": {
+      "message": "Снимок экрана"
+   },
+   "text_21": {
+      "message": "Сохранить рисунок"
+   },
+   "text_22": {
+      "message": "Понятно"
+   },
+   "text_4": {
+      "message": "Обводка"
+   },
+   "text_5": {
+      "message": "Тень"
+   },
+   "text_color": {
+      "message": "Цвет"
+   },
+   "text_density": {
+      "message": "Плотность"
+   },
+   "text_offset": {
+      "message": "Смещение"
+   },
+   "text_opacity": {
+      "message": "Непрозр."
+   },
+   "text_placeholder": {
+      "message": "Введите…"
+   },
+   "text_size": {
+      "message": "Размер"
+   },
+   "text_spread": {
+      "message": "Разброс"
+   },
+   "text_textcolor": {
+      "message": "Цвет текста"
+   },
+   "title_1": {
+      "message": "Закрыть"
+   },
+   "title_25": {
+      "message": "Очистить все рисунки"
+   },
+   "title_3": {
+      "message": "Отменить"
+   },
+   "title_35": {
+      "message": "Кликать сквозь рисунок (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Сбросить масштаб"
+   },
+   "title_38": {
+      "message": "Свернуть"
+   },
+   "title_4": {
+      "message": "Повторить"
+   },
+   "title_custom_bg": {
+      "message": "Свой фон"
+   },
+   "title_custom_color": {
+      "message": "Свой цвет"
+   },
+   "title_expand": {
+      "message": "Развернуть Web Paint"
+   },
+   "title_help": {
+      "message": "Справка"
+   },
+   "title_nofill": {
+      "message": "Без заливки"
+   },
+   "title_transparent": {
+      "message": "Прозрачный"
+   },
+   "title_zoomin": {
+      "message": "Увеличить"
+   },
+   "title_zoomout": {
+      "message": "Уменьшить"
+   },
+   "tool_draw": {
+      "message": "Перо"
+   },
+   "tool_eraser": {
+      "message": "Ластик"
+   },
+   "tool_select": {
+      "message": "Выбрать и переместить"
+   },
+   "tool_shapes": {
+      "message": "Фигуры"
+   },
+   "tool_spray": {
+      "message": "Распылитель"
+   },
+   "tool_text": {
+      "message": "Текст"
+   }
+}

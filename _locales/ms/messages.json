@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Lukis pada mana-mana laman web menggunakan alat lukisan yang mudah, kemudian cetak hasilnya."
+   },
+   "AppName": {
+      "message": "Web Paint untuk Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Laman utama"
+   },
+   "RateUs": {
+      "message": "Sila nilai kami!"
+   },
+   "aria_shapes": {
+      "message": "Bentuk"
+   },
+   "aria_tools": {
+      "message": "Alat"
+   },
+   "cmd_passthrough": {
+      "message": "Togol mod klik tembus"
+   },
+   "cmd_toggle": {
+      "message": "Togol Web Paint pada halaman semasa"
+   },
+   "context_1": {
+      "message": "Buka dalam tab"
+   },
+   "context_2": {
+      "message": "Buka pada halaman"
+   },
+   "context_3": {
+      "message": "Buka dalam tetingkap"
+   },
+   "context_4": {
+      "message": "Buka dalam pop timbul"
+   },
+   "hint_eraser": {
+      "message": "Seret merentasi mana-mana garisan atau bentuk untuk memadamnya."
+   },
+   "hint_select": {
+      "message": "Klik mana-mana lukisan untuk memilihnya, kemudian seret untuk mengalihkannya. Tekan \u003Cb>Delete\u003C/b> untuk membuangnya."
+   },
+   "msg_capture_error": {
+      "message": "Tidak dapat menangkap halaman ini"
+   },
+   "msg_captured": {
+      "message": "Tangkapan skrin diambil"
+   },
+   "msg_cleared": {
+      "message": "Kanvas dikosongkan"
+   },
+   "msg_export_error": {
+      "message": "Tidak dapat mengeksport lukisan"
+   },
+   "msg_exported": {
+      "message": "PNG dieksport"
+   },
+   "msg_help": {
+      "message": "Pilih alat, kemudian lukis pada halaman"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint tidak boleh melukis pada halaman ini"
+   },
+   "msg_nothing_clear": {
+      "message": "Tiada apa-apa untuk dikosongkan"
+   },
+   "msg_onboard": {
+      "message": "Pilih alat dan terus lukis pada halaman. Seret bahagian atas bar alat untuk mengalihkannya ke mana-mana."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: mod klik tembus dihidupkan - tekan Alt+Shift+W atau Esc untuk melukis semula"
+   },
+   "msg_saved": {
+      "message": "Lukisan disimpan"
+   },
+   "shape_arrow": {
+      "message": "Anak panah"
+   },
+   "shape_ellipse": {
+      "message": "Bulatan"
+   },
+   "shape_hexagon": {
+      "message": "Heksagon"
+   },
+   "shape_line": {
+      "message": "Garisan"
+   },
+   "shape_rect": {
+      "message": "Segi empat tepat"
+   },
+   "shape_triangle": {
+      "message": "Segi tiga"
+   },
+   "text_14": {
+      "message": "Gandakan"
+   },
+   "text_15": {
+      "message": "Padam"
+   },
+   "text_16": {
+      "message": "Lanjutan"
+   },
+   "text_17": {
+      "message": "Latar kanvas"
+   },
+   "text_18": {
+      "message": "Simpan PNG"
+   },
+   "text_19": {
+      "message": "Cetak"
+   },
+   "text_2": {
+      "message": "Isi"
+   },
+   "text_20": {
+      "message": "Tangkapan skrin"
+   },
+   "text_21": {
+      "message": "Simpan lukisan"
+   },
+   "text_22": {
+      "message": "Faham"
+   },
+   "text_4": {
+      "message": "Garisan"
+   },
+   "text_5": {
+      "message": "Bayangan"
+   },
+   "text_color": {
+      "message": "Warna"
+   },
+   "text_density": {
+      "message": "Kepadatan"
+   },
+   "text_offset": {
+      "message": "Anjakan"
+   },
+   "text_opacity": {
+      "message": "Kelegapan"
+   },
+   "text_placeholder": {
+      "message": "Taip…"
+   },
+   "text_size": {
+      "message": "Saiz"
+   },
+   "text_spread": {
+      "message": "Sebaran"
+   },
+   "text_textcolor": {
+      "message": "Warna teks"
+   },
+   "title_1": {
+      "message": "Tutup"
+   },
+   "title_25": {
+      "message": "Kosongkan semua lukisan"
+   },
+   "title_3": {
+      "message": "Buat asal"
+   },
+   "title_35": {
+      "message": "Klik tembus ke halaman (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Set semula zum"
+   },
+   "title_38": {
+      "message": "Minimumkan"
+   },
+   "title_4": {
+      "message": "Buat semula"
+   },
+   "title_custom_bg": {
+      "message": "Latar belakang tersuai"
+   },
+   "title_custom_color": {
+      "message": "Warna tersuai"
+   },
+   "title_expand": {
+      "message": "Kembangkan Web Paint"
+   },
+   "title_help": {
+      "message": "Bantuan"
+   },
+   "title_nofill": {
+      "message": "Tiada isi"
+   },
+   "title_transparent": {
+      "message": "Lutsinar"
+   },
+   "title_zoomin": {
+      "message": "Zum masuk"
+   },
+   "title_zoomout": {
+      "message": "Zum keluar"
+   },
+   "tool_draw": {
+      "message": "Pen"
+   },
+   "tool_eraser": {
+      "message": "Pemadam"
+   },
+   "tool_select": {
+      "message": "Pilih & alih"
+   },
+   "tool_shapes": {
+      "message": "Bentuk"
+   },
+   "tool_spray": {
+      "message": "Sembur"
+   },
+   "tool_text": {
+      "message": "Teks"
+   }
+}

@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "किसी भी वेबसाइट पर आसान ड्रॉइंग टूल्स से बनाएँ, फिर नतीजा प्रिंट करें।"
+   },
+   "AppName": {
+      "message": "Google Chrome™ के लिए Web Paint"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "मुखपृष्ठ"
+   },
+   "RateUs": {
+      "message": "कृपया हमें रेट करें!"
+   },
+   "aria_shapes": {
+      "message": "आकृतियाँ"
+   },
+   "aria_tools": {
+      "message": "टूल्स"
+   },
+   "cmd_passthrough": {
+      "message": "क्लिक-थ्रू मोड चालू या बंद करें"
+   },
+   "cmd_toggle": {
+      "message": "मौजूदा पेज पर Web Paint चालू या बंद करें"
+   },
+   "context_1": {
+      "message": "टैब में खोलें"
+   },
+   "context_2": {
+      "message": "पेज में खोलें"
+   },
+   "context_3": {
+      "message": "विंडो में खोलें"
+   },
+   "context_4": {
+      "message": "पॉपअप में खोलें"
+   },
+   "hint_eraser": {
+      "message": "मिटाने के लिए किसी भी रेखा या आकृति पर खींचें।"
+   },
+   "hint_select": {
+      "message": "किसी भी ड्रॉइंग पर क्लिक करके उसे चुनें, फिर खींचकर ले जाएँ। हटाने के लिए \u003Cb>Delete\u003C/b> दबाएँ।"
+   },
+   "msg_capture_error": {
+      "message": "इस पेज को कैप्चर नहीं किया जा सका"
+   },
+   "msg_captured": {
+      "message": "स्क्रीनशॉट लिया गया"
+   },
+   "msg_cleared": {
+      "message": "कैनवास साफ़ हो गया"
+   },
+   "msg_export_error": {
+      "message": "ड्रॉइंग एक्सपोर्ट नहीं हो सकी"
+   },
+   "msg_exported": {
+      "message": "PNG एक्सपोर्ट हो गई"
+   },
+   "msg_help": {
+      "message": "कोई टूल चुनें, फिर पेज पर बनाएँ"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint इस पेज पर नहीं बना सकता"
+   },
+   "msg_nothing_clear": {
+      "message": "साफ़ करने के लिए कुछ नहीं है"
+   },
+   "msg_onboard": {
+      "message": "कोई टूल चुनें और सीधे पेज पर बनाएँ। टूलबार को कहीं भी ले जाने के लिए उसका हेडर खींचें।"
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: क्लिक-थ्रू चालू है - फिर से बनाने के लिए Alt+Shift+W या Esc दबाएँ"
+   },
+   "msg_saved": {
+      "message": "ड्रॉइंग सेव हो गई"
+   },
+   "shape_arrow": {
+      "message": "तीर"
+   },
+   "shape_ellipse": {
+      "message": "वृत्त"
+   },
+   "shape_hexagon": {
+      "message": "षट्भुज"
+   },
+   "shape_line": {
+      "message": "रेखा"
+   },
+   "shape_rect": {
+      "message": "आयत"
+   },
+   "shape_triangle": {
+      "message": "त्रिभुज"
+   },
+   "text_14": {
+      "message": "डुप्लिकेट"
+   },
+   "text_15": {
+      "message": "हटाएँ"
+   },
+   "text_16": {
+      "message": "उन्नत"
+   },
+   "text_17": {
+      "message": "कैनवास पृष्ठभूमि"
+   },
+   "text_18": {
+      "message": "PNG सेव करें"
+   },
+   "text_19": {
+      "message": "प्रिंट"
+   },
+   "text_2": {
+      "message": "भरण"
+   },
+   "text_20": {
+      "message": "स्क्रीनशॉट"
+   },
+   "text_21": {
+      "message": "ड्रॉइंग सेव करें"
+   },
+   "text_22": {
+      "message": "समझ गए"
+   },
+   "text_4": {
+      "message": "रूपरेखा"
+   },
+   "text_5": {
+      "message": "छाया"
+   },
+   "text_color": {
+      "message": "रंग"
+   },
+   "text_density": {
+      "message": "घनत्व"
+   },
+   "text_offset": {
+      "message": "दूरी"
+   },
+   "text_opacity": {
+      "message": "ओपैसिटी"
+   },
+   "text_placeholder": {
+      "message": "लिखें…"
+   },
+   "text_size": {
+      "message": "आकार"
+   },
+   "text_spread": {
+      "message": "फैलाव"
+   },
+   "text_textcolor": {
+      "message": "पाठ रंग"
+   },
+   "title_1": {
+      "message": "बंद करें"
+   },
+   "title_25": {
+      "message": "सभी ड्रॉइंग साफ़ करें"
+   },
+   "title_3": {
+      "message": "पूर्ववत करें"
+   },
+   "title_35": {
+      "message": "पेज पर क्लिक-थ्रू करें (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "ज़ूम रीसेट करें"
+   },
+   "title_38": {
+      "message": "छोटा करें"
+   },
+   "title_4": {
+      "message": "फिर से करें"
+   },
+   "title_custom_bg": {
+      "message": "कस्टम पृष्ठभूमि"
+   },
+   "title_custom_color": {
+      "message": "कस्टम रंग"
+   },
+   "title_expand": {
+      "message": "Web Paint बड़ा करें"
+   },
+   "title_help": {
+      "message": "मदद"
+   },
+   "title_nofill": {
+      "message": "कोई भरण नहीं"
+   },
+   "title_transparent": {
+      "message": "पारदर्शी"
+   },
+   "title_zoomin": {
+      "message": "ज़ूम इन"
+   },
+   "title_zoomout": {
+      "message": "ज़ूम आउट"
+   },
+   "tool_draw": {
+      "message": "पेन"
+   },
+   "tool_eraser": {
+      "message": "इरेज़र"
+   },
+   "tool_select": {
+      "message": "चुनें और ले जाएँ"
+   },
+   "tool_shapes": {
+      "message": "आकृतियाँ"
+   },
+   "tool_spray": {
+      "message": "स्प्रे"
+   },
+   "tool_text": {
+      "message": "टेक्स्ट"
+   }
+}

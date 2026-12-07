@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Teiknaðu beint á hvaða vefsíðu sem er með einföldum teikniverkfærum og prentaðu svo útkomuna."
+   },
+   "AppName": {
+      "message": "Web Paint fyrir Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Heimasíða"
+   },
+   "RateUs": {
+      "message": "Gefðu okkur einkunn!"
+   },
+   "aria_shapes": {
+      "message": "Form"
+   },
+   "aria_tools": {
+      "message": "Verkfæri"
+   },
+   "cmd_passthrough": {
+      "message": "Kveikja eða slökkva á gegnumsmelli"
+   },
+   "cmd_toggle": {
+      "message": "Kveikja eða slökkva á Web Paint á þessari síðu"
+   },
+   "context_1": {
+      "message": "Opna í flipa"
+   },
+   "context_2": {
+      "message": "Opna á síðu"
+   },
+   "context_3": {
+      "message": "Opna í glugga"
+   },
+   "context_4": {
+      "message": "Opna í sprettiglugga"
+   },
+   "hint_eraser": {
+      "message": "Dragðu yfir strik eða form til að stroka það út."
+   },
+   "hint_select": {
+      "message": "Smelltu á teikningu til að velja hana og dragðu til að færa hana. Ýttu á <b>Delete</b> til að eyða henni."
+   },
+   "msg_capture_error": {
+      "message": "Ekki tókst að taka skjámynd af þessari síðu"
+   },
+   "msg_captured": {
+      "message": "Skjámynd tekin"
+   },
+   "msg_cleared": {
+      "message": "Teikniflötur hreinsaður"
+   },
+   "msg_export_error": {
+      "message": "Ekki tókst að flytja teikninguna út"
+   },
+   "msg_exported": {
+      "message": "PNG flutt út"
+   },
+   "msg_help": {
+      "message": "Veldu verkfæri og teiknaðu á síðuna"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint getur ekki teiknað á þessa síðu"
+   },
+   "msg_nothing_clear": {
+      "message": "Ekkert til að hreinsa"
+   },
+   "msg_onboard": {
+      "message": "Veldu verkfæri og teiknaðu beint á síðuna. Dragðu efstu rönd tækjastikunnar til að færa hana hvert sem er."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: kveikt er á gegnumsmelli – ýttu á Alt+Shift+W eða Esc til að teikna aftur"
+   },
+   "msg_saved": {
+      "message": "Teikning vistuð"
+   },
+   "shape_arrow": {
+      "message": "Ör"
+   },
+   "shape_ellipse": {
+      "message": "Hringur"
+   },
+   "shape_hexagon": {
+      "message": "Sexhyrningur"
+   },
+   "shape_line": {
+      "message": "Lína"
+   },
+   "shape_rect": {
+      "message": "Ferhyrningur"
+   },
+   "shape_triangle": {
+      "message": "Þríhyrningur"
+   },
+   "text_14": {
+      "message": "Afrita"
+   },
+   "text_15": {
+      "message": "Eyða"
+   },
+   "text_16": {
+      "message": "Ítarlegt"
+   },
+   "text_17": {
+      "message": "Bakgrunnur flatar"
+   },
+   "text_18": {
+      "message": "Vista PNG"
+   },
+   "text_19": {
+      "message": "Prenta"
+   },
+   "text_2": {
+      "message": "Fylling"
+   },
+   "text_20": {
+      "message": "Skjámynd"
+   },
+   "text_21": {
+      "message": "Vista teikningu"
+   },
+   "text_22": {
+      "message": "Ég skil"
+   },
+   "text_4": {
+      "message": "Strik"
+   },
+   "text_5": {
+      "message": "Skuggi"
+   },
+   "text_color": {
+      "message": "Litur"
+   },
+   "text_density": {
+      "message": "Þéttleiki"
+   },
+   "text_offset": {
+      "message": "Hliðrun"
+   },
+   "text_opacity": {
+      "message": "Ógegnsæi"
+   },
+   "text_placeholder": {
+      "message": "Skrifa…"
+   },
+   "text_size": {
+      "message": "Stærð"
+   },
+   "text_spread": {
+      "message": "Dreifing"
+   },
+   "text_textcolor": {
+      "message": "Textalitur"
+   },
+   "title_1": {
+      "message": "Loka"
+   },
+   "title_25": {
+      "message": "Hreinsa allar teikningar"
+   },
+   "title_3": {
+      "message": "Afturkalla"
+   },
+   "title_35": {
+      "message": "Smella í gegn á síðuna (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Endurstilla aðdrátt"
+   },
+   "title_38": {
+      "message": "Lágmarka"
+   },
+   "title_4": {
+      "message": "Endurtaka"
+   },
+   "title_custom_bg": {
+      "message": "Sérsniðinn bakgrunnur"
+   },
+   "title_custom_color": {
+      "message": "Sérsniðinn litur"
+   },
+   "title_expand": {
+      "message": "Stækka Web Paint"
+   },
+   "title_help": {
+      "message": "Hjálp"
+   },
+   "title_nofill": {
+      "message": "Engin fylling"
+   },
+   "title_transparent": {
+      "message": "Gagnsætt"
+   },
+   "title_zoomin": {
+      "message": "Auka aðdrátt"
+   },
+   "title_zoomout": {
+      "message": "Minnka aðdrátt"
+   },
+   "tool_draw": {
+      "message": "Penni"
+   },
+   "tool_eraser": {
+      "message": "Strokleður"
+   },
+   "tool_select": {
+      "message": "Velja og færa"
+   },
+   "tool_shapes": {
+      "message": "Form"
+   },
+   "tool_spray": {
+      "message": "Úði"
+   },
+   "tool_text": {
+      "message": "Texti"
+   }
+}

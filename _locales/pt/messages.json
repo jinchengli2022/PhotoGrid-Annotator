@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Desenhe direto em qualquer site com ferramentas simples e imprima o resultado."
+   },
+   "AppName": {
+      "message": "Web Paint para Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Página inicial"
+   },
+   "RateUs": {
+      "message": "Avalie-nos!"
+   },
+   "aria_shapes": {
+      "message": "Formas"
+   },
+   "aria_tools": {
+      "message": "Ferramentas"
+   },
+   "cmd_passthrough": {
+      "message": "Ativar/desativar o clique passante"
+   },
+   "cmd_toggle": {
+      "message": "Ativar/desativar o Web Paint na página atual"
+   },
+   "context_1": {
+      "message": "Abrir em guia"
+   },
+   "context_2": {
+      "message": "Abrir na página"
+   },
+   "context_3": {
+      "message": "Abrir em janela"
+   },
+   "context_4": {
+      "message": "Abrir em pop-up"
+   },
+   "hint_eraser": {
+      "message": "Arraste sobre qualquer traço ou forma para apagá-lo."
+   },
+   "hint_select": {
+      "message": "Clique em um desenho para selecioná-lo e arraste para movê-lo. Pressione \u003Cb>Delete\u003C/b> para removê-lo."
+   },
+   "msg_capture_error": {
+      "message": "Não foi possível capturar esta página"
+   },
+   "msg_captured": {
+      "message": "Captura de tela feita"
+   },
+   "msg_cleared": {
+      "message": "Tela de desenho limpa"
+   },
+   "msg_export_error": {
+      "message": "Não foi possível exportar o desenho"
+   },
+   "msg_exported": {
+      "message": "PNG exportado"
+   },
+   "msg_help": {
+      "message": "Escolha uma ferramenta e desenhe na página"
+   },
+   "msg_inject_error": {
+      "message": "O Web Paint não pode desenhar nesta página"
+   },
+   "msg_nothing_clear": {
+      "message": "Nada para limpar"
+   },
+   "msg_onboard": {
+      "message": "Escolha uma ferramenta e desenhe direto na página. Arraste o cabeçalho da barra de ferramentas para movê-la."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: o clique passante está ativado - pressione Alt+Shift+W ou Esc para desenhar de novo"
+   },
+   "msg_saved": {
+      "message": "Desenho salvo"
+   },
+   "shape_arrow": {
+      "message": "Seta"
+   },
+   "shape_ellipse": {
+      "message": "Círculo"
+   },
+   "shape_hexagon": {
+      "message": "Hexágono"
+   },
+   "shape_line": {
+      "message": "Linha"
+   },
+   "shape_rect": {
+      "message": "Retângulo"
+   },
+   "shape_triangle": {
+      "message": "Triângulo"
+   },
+   "text_14": {
+      "message": "Duplicar"
+   },
+   "text_15": {
+      "message": "Excluir"
+   },
+   "text_16": {
+      "message": "Avançado"
+   },
+   "text_17": {
+      "message": "Fundo da tela"
+   },
+   "text_18": {
+      "message": "Salvar PNG"
+   },
+   "text_19": {
+      "message": "Imprimir"
+   },
+   "text_2": {
+      "message": "Preenchimento"
+   },
+   "text_20": {
+      "message": "Captura"
+   },
+   "text_21": {
+      "message": "Salvar desenho"
+   },
+   "text_22": {
+      "message": "Entendi"
+   },
+   "text_4": {
+      "message": "Traço"
+   },
+   "text_5": {
+      "message": "Sombra"
+   },
+   "text_color": {
+      "message": "Cor"
+   },
+   "text_density": {
+      "message": "Densidade"
+   },
+   "text_offset": {
+      "message": "Distância"
+   },
+   "text_opacity": {
+      "message": "Opacidade"
+   },
+   "text_placeholder": {
+      "message": "Digite…"
+   },
+   "text_size": {
+      "message": "Tamanho"
+   },
+   "text_spread": {
+      "message": "Alcance"
+   },
+   "text_textcolor": {
+      "message": "Texto"
+   },
+   "title_1": {
+      "message": "Fechar"
+   },
+   "title_25": {
+      "message": "Limpar todos os desenhos"
+   },
+   "title_3": {
+      "message": "Desfazer"
+   },
+   "title_35": {
+      "message": "Clicar através na página (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Redefinir zoom"
+   },
+   "title_38": {
+      "message": "Minimizar"
+   },
+   "title_4": {
+      "message": "Refazer"
+   },
+   "title_custom_bg": {
+      "message": "Fundo personalizado"
+   },
+   "title_custom_color": {
+      "message": "Cor personalizada"
+   },
+   "title_expand": {
+      "message": "Expandir o Web Paint"
+   },
+   "title_help": {
+      "message": "Ajuda"
+   },
+   "title_nofill": {
+      "message": "Sem preenchimento"
+   },
+   "title_transparent": {
+      "message": "Transparente"
+   },
+   "title_zoomin": {
+      "message": "Aumentar zoom"
+   },
+   "title_zoomout": {
+      "message": "Diminuir zoom"
+   },
+   "tool_draw": {
+      "message": "Lápis"
+   },
+   "tool_eraser": {
+      "message": "Borracha"
+   },
+   "tool_select": {
+      "message": "Selecionar e mover"
+   },
+   "tool_shapes": {
+      "message": "Formas"
+   },
+   "tool_spray": {
+      "message": "Spray"
+   },
+   "tool_text": {
+      "message": "Texto"
+   }
+}

@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Рисувайте върху всеки сайт с прости инструменти за рисуване и отпечатайте резултата."
+   },
+   "AppName": {
+      "message": "Web Paint за Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Начална страница"
+   },
+   "RateUs": {
+      "message": "Моля, оценете ни!"
+   },
+   "aria_shapes": {
+      "message": "Фигури"
+   },
+   "aria_tools": {
+      "message": "Инструменти"
+   },
+   "cmd_passthrough": {
+      "message": "Превключване на кликването през рисунката"
+   },
+   "cmd_toggle": {
+      "message": "Включване или изключване на Web Paint на текущата страница"
+   },
+   "context_1": {
+      "message": "Отваряне в раздел"
+   },
+   "context_2": {
+      "message": "Отваряне в страницата"
+   },
+   "context_3": {
+      "message": "Отваряне в прозорец"
+   },
+   "context_4": {
+      "message": "Отваряне в изскачащ прозорец"
+   },
+   "hint_eraser": {
+      "message": "Плъзнете върху линия или фигура, за да я изтриете."
+   },
+   "hint_select": {
+      "message": "Щракнете върху рисунка, за да я изберете, след което я плъзнете. Натиснете \u003Cb>Delete\u003C/b>, за да я премахнете."
+   },
+   "msg_capture_error": {
+      "message": "Тази страница не може да бъде заснета"
+   },
+   "msg_captured": {
+      "message": "Екранната снимка е направена"
+   },
+   "msg_cleared": {
+      "message": "Платното е изчистено"
+   },
+   "msg_export_error": {
+      "message": "Рисунката не може да бъде експортирана"
+   },
+   "msg_exported": {
+      "message": "PNG е експортиран"
+   },
+   "msg_help": {
+      "message": "Изберете инструмент и рисувайте върху страницата"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint не може да рисува на тази страница"
+   },
+   "msg_nothing_clear": {
+      "message": "Няма какво да се изчисти"
+   },
+   "msg_onboard": {
+      "message": "Изберете инструмент и рисувайте направо върху страницата. Плъзнете заглавната лента, за да преместите панела където пожелаете."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: кликването през рисунката е включено – натиснете Alt+Shift+W или Esc, за да рисувате отново"
+   },
+   "msg_saved": {
+      "message": "Рисунката е запазена"
+   },
+   "shape_arrow": {
+      "message": "Стрелка"
+   },
+   "shape_ellipse": {
+      "message": "Кръг"
+   },
+   "shape_hexagon": {
+      "message": "Шестоъгълник"
+   },
+   "shape_line": {
+      "message": "Линия"
+   },
+   "shape_rect": {
+      "message": "Правоъгълник"
+   },
+   "shape_triangle": {
+      "message": "Триъгълник"
+   },
+   "text_14": {
+      "message": "Дублиране"
+   },
+   "text_15": {
+      "message": "Изтриване"
+   },
+   "text_16": {
+      "message": "Разширени"
+   },
+   "text_17": {
+      "message": "Фон на платното"
+   },
+   "text_18": {
+      "message": "Запази PNG"
+   },
+   "text_19": {
+      "message": "Печат"
+   },
+   "text_2": {
+      "message": "Запълване"
+   },
+   "text_20": {
+      "message": "Екранна снимка"
+   },
+   "text_21": {
+      "message": "Запази рисунката"
+   },
+   "text_22": {
+      "message": "Разбрах"
+   },
+   "text_4": {
+      "message": "Контур"
+   },
+   "text_5": {
+      "message": "Сянка"
+   },
+   "text_color": {
+      "message": "Цвят"
+   },
+   "text_density": {
+      "message": "Плътност"
+   },
+   "text_offset": {
+      "message": "Отместване"
+   },
+   "text_opacity": {
+      "message": "Непрозр."
+   },
+   "text_placeholder": {
+      "message": "Пишете…"
+   },
+   "text_size": {
+      "message": "Размер"
+   },
+   "text_spread": {
+      "message": "Обхват"
+   },
+   "text_textcolor": {
+      "message": "Цвят на текста"
+   },
+   "title_1": {
+      "message": "Затваряне"
+   },
+   "title_25": {
+      "message": "Изчистване на всички рисунки"
+   },
+   "title_3": {
+      "message": "Отмяна"
+   },
+   "title_35": {
+      "message": "Кликване през рисунката (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Нулиране на мащаба"
+   },
+   "title_38": {
+      "message": "Минимизиране"
+   },
+   "title_4": {
+      "message": "Повтаряне"
+   },
+   "title_custom_bg": {
+      "message": "Собствен фон"
+   },
+   "title_custom_color": {
+      "message": "Собствен цвят"
+   },
+   "title_expand": {
+      "message": "Разгъване на Web Paint"
+   },
+   "title_help": {
+      "message": "Помощ"
+   },
+   "title_nofill": {
+      "message": "Без запълване"
+   },
+   "title_transparent": {
+      "message": "Прозрачен"
+   },
+   "title_zoomin": {
+      "message": "Увеличаване"
+   },
+   "title_zoomout": {
+      "message": "Намаляване"
+   },
+   "tool_draw": {
+      "message": "Писалка"
+   },
+   "tool_eraser": {
+      "message": "Гума"
+   },
+   "tool_select": {
+      "message": "Избор и преместване"
+   },
+   "tool_shapes": {
+      "message": "Фигури"
+   },
+   "tool_spray": {
+      "message": "Спрей"
+   },
+   "tool_text": {
+      "message": "Текст"
+   }
+}

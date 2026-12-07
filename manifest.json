@@ -1,0 +1,58 @@
+{
+   "action": {
+      "default_icon": {
+         "16": "img/16.png",
+         "32": "img/32.png",
+         "48": "img/48.png",
+         "64": "img/64.png"
+      },
+      "default_title": "摄影Web赏析工具"
+   },
+   "background": {
+      "service_worker": "/js/background.js"
+   },
+   "commands": {
+      "_execute_action": {
+         "description": "__MSG_cmd_toggle__",
+         "suggested_key": {
+            "default": "Alt+W"
+         }
+      },
+      "toggle-passthrough": {
+         "description": "__MSG_cmd_passthrough__",
+         "suggested_key": {
+            "default": "Alt+Shift+W"
+         }
+      },
+      "toggle-pen-shape": {
+         "description": "__MSG_cmd_toggle_pen_shape__",
+         "suggested_key": {
+            "default": "Alt+Shift+D"
+         }
+      },
+      "frame-thirds": {
+         "description": "__MSG_cmd_frame_thirds__",
+         "suggested_key": {
+            "default": "Alt+G"
+         }
+      }
+   },
+   "default_locale": "en",
+   "description": "__MSG_AppDesc__",
+   "icons": {
+      "128": "img/128.png",
+      "16": "img/16.png",
+      "32": "img/32.png",
+      "48": "img/48.png",
+      "64": "img/64.png"
+   },
+   "manifest_version": 3,
+   "name": "摄影Web赏析工具",
+   "offline_enabled": true,
+   "permissions": [ "storage", "activeTab", "contextMenus", "scripting" ],
+   "version": "3.2.0",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "/ui/index.html" ]
+   } ]
+}

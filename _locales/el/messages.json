@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Σχεδιάστε πάνω σε οποιονδήποτε ιστότοπο με απλά εργαλεία σχεδίασης και εκτυπώστε το αποτέλεσμα."
+   },
+   "AppName": {
+      "message": "Web Paint για το Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Αρχική σελίδα"
+   },
+   "RateUs": {
+      "message": "Παρακαλούμε αξιολογήστε μας!"
+   },
+   "aria_shapes": {
+      "message": "Σχήματα"
+   },
+   "aria_tools": {
+      "message": "Εργαλεία"
+   },
+   "cmd_passthrough": {
+      "message": "Εναλλαγή λειτουργίας κλικ στη σελίδα"
+   },
+   "cmd_toggle": {
+      "message": "Εναλλαγή του Web Paint στην τρέχουσα σελίδα"
+   },
+   "context_1": {
+      "message": "Άνοιγμα σε καρτέλα"
+   },
+   "context_2": {
+      "message": "Άνοιγμα στη σελίδα"
+   },
+   "context_3": {
+      "message": "Άνοιγμα σε παράθυρο"
+   },
+   "context_4": {
+      "message": "Άνοιγμα σε αναδυόμενο παράθυρο"
+   },
+   "hint_eraser": {
+      "message": "Σύρετε πάνω από οποιαδήποτε γραμμή ή σχήμα για να το σβήσετε."
+   },
+   "hint_select": {
+      "message": "Κάντε κλικ σε ένα σχέδιο για να το επιλέξετε και σύρετέ το για να το μετακινήσετε. Πατήστε \u003Cb>Delete\u003C/b> για να το διαγράψετε."
+   },
+   "msg_capture_error": {
+      "message": "Δεν ήταν δυνατή η λήψη αυτής της σελίδας"
+   },
+   "msg_captured": {
+      "message": "Το στιγμιότυπο ελήφθη"
+   },
+   "msg_cleared": {
+      "message": "Ο καμβάς καθαρίστηκε"
+   },
+   "msg_export_error": {
+      "message": "Δεν ήταν δυνατή η εξαγωγή του σχεδίου"
+   },
+   "msg_exported": {
+      "message": "Το PNG εξήχθη"
+   },
+   "msg_help": {
+      "message": "Διαλέξτε ένα εργαλείο και σχεδιάστε στη σελίδα"
+   },
+   "msg_inject_error": {
+      "message": "Το Web Paint δεν μπορεί να σχεδιάσει σε αυτήν τη σελίδα"
+   },
+   "msg_nothing_clear": {
+      "message": "Δεν υπάρχει τίποτα για καθαρισμό"
+   },
+   "msg_onboard": {
+      "message": "Διαλέξτε ένα εργαλείο και σχεδιάστε απευθείας στη σελίδα. Σύρετε την κεφαλίδα της γραμμής εργαλείων για να τη μετακινήσετε όπου θέλετε."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: τα κλικ περνούν στη σελίδα - πατήστε Alt+Shift+W ή Esc για να σχεδιάσετε ξανά"
+   },
+   "msg_saved": {
+      "message": "Το σχέδιο αποθηκεύτηκε"
+   },
+   "shape_arrow": {
+      "message": "Βέλος"
+   },
+   "shape_ellipse": {
+      "message": "Κύκλος"
+   },
+   "shape_hexagon": {
+      "message": "Εξάγωνο"
+   },
+   "shape_line": {
+      "message": "Γραμμή"
+   },
+   "shape_rect": {
+      "message": "Ορθογώνιο"
+   },
+   "shape_triangle": {
+      "message": "Τρίγωνο"
+   },
+   "text_14": {
+      "message": "Διπλασιασμός"
+   },
+   "text_15": {
+      "message": "Διαγραφή"
+   },
+   "text_16": {
+      "message": "Για προχωρημένους"
+   },
+   "text_17": {
+      "message": "Φόντο καμβά"
+   },
+   "text_18": {
+      "message": "Αποθήκευση PNG"
+   },
+   "text_19": {
+      "message": "Εκτύπωση"
+   },
+   "text_2": {
+      "message": "Γέμισμα"
+   },
+   "text_20": {
+      "message": "Στιγμιότυπο"
+   },
+   "text_21": {
+      "message": "Αποθήκευση σχεδίου"
+   },
+   "text_22": {
+      "message": "Το κατάλαβα"
+   },
+   "text_4": {
+      "message": "Γραμμή"
+   },
+   "text_5": {
+      "message": "Σκιά"
+   },
+   "text_color": {
+      "message": "Χρώμα"
+   },
+   "text_density": {
+      "message": "Πυκνότητα"
+   },
+   "text_offset": {
+      "message": "Απόσταση"
+   },
+   "text_opacity": {
+      "message": "Διαφάνεια"
+   },
+   "text_placeholder": {
+      "message": "Γράψτε…"
+   },
+   "text_size": {
+      "message": "Μέγεθος"
+   },
+   "text_spread": {
+      "message": "Εύρος"
+   },
+   "text_textcolor": {
+      "message": "Κείμενο"
+   },
+   "title_1": {
+      "message": "Κλείσιμο"
+   },
+   "title_25": {
+      "message": "Εκκαθάριση όλων των σχεδίων"
+   },
+   "title_3": {
+      "message": "Αναίρεση"
+   },
+   "title_35": {
+      "message": "Κλικ απευθείας στη σελίδα (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Επαναφορά ζουμ"
+   },
+   "title_38": {
+      "message": "Ελαχιστοποίηση"
+   },
+   "title_4": {
+      "message": "Επανάληψη"
+   },
+   "title_custom_bg": {
+      "message": "Προσαρμοσμένο φόντο"
+   },
+   "title_custom_color": {
+      "message": "Προσαρμοσμένο χρώμα"
+   },
+   "title_expand": {
+      "message": "Ανάπτυξη του Web Paint"
+   },
+   "title_help": {
+      "message": "Βοήθεια"
+   },
+   "title_nofill": {
+      "message": "Χωρίς γέμισμα"
+   },
+   "title_transparent": {
+      "message": "Διαφανές"
+   },
+   "title_zoomin": {
+      "message": "Μεγέθυνση"
+   },
+   "title_zoomout": {
+      "message": "Σμίκρυνση"
+   },
+   "tool_draw": {
+      "message": "Πένα"
+   },
+   "tool_eraser": {
+      "message": "Γόμα"
+   },
+   "tool_select": {
+      "message": "Επιλογή και μετακίνηση"
+   },
+   "tool_shapes": {
+      "message": "Σχήματα"
+   },
+   "tool_spray": {
+      "message": "Σπρέι"
+   },
+   "tool_text": {
+      "message": "Κείμενο"
+   }
+}

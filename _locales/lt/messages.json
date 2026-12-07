@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Pieškite tiesiai bet kurioje svetainėje paprastais piešimo įrankiais ir atsispausdinkite rezultatą."
+   },
+   "AppName": {
+      "message": "Web Paint, skirtas Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Pradinis puslapis"
+   },
+   "RateUs": {
+      "message": "Įvertinkite mus!"
+   },
+   "aria_shapes": {
+      "message": "Figūros"
+   },
+   "aria_tools": {
+      "message": "Įrankiai"
+   },
+   "cmd_passthrough": {
+      "message": "Įjungti arba išjungti spustelėjimų praleidimą"
+   },
+   "cmd_toggle": {
+      "message": "Įjungti arba išjungti Web Paint dabartiniame puslapyje"
+   },
+   "context_1": {
+      "message": "Atidaryti skirtuke"
+   },
+   "context_2": {
+      "message": "Atidaryti puslapyje"
+   },
+   "context_3": {
+      "message": "Atidaryti lange"
+   },
+   "context_4": {
+      "message": "Atidaryti iššokančiajame lange"
+   },
+   "hint_eraser": {
+      "message": "Vilkite per liniją ar figūrą, kad ją ištrintumėte."
+   },
+   "hint_select": {
+      "message": "Spustelėkite piešinį, kad jį pažymėtumėte, ir vilkite, kad perkeltumėte. Paspauskite \u003Cb>Delete\u003C/b>, kad jį pašalintumėte."
+   },
+   "msg_capture_error": {
+      "message": "Nepavyko padaryti šio puslapio ekrano kopijos"
+   },
+   "msg_captured": {
+      "message": "Ekrano kopija padaryta"
+   },
+   "msg_cleared": {
+      "message": "Drobė išvalyta"
+   },
+   "msg_export_error": {
+      "message": "Nepavyko eksportuoti piešinio"
+   },
+   "msg_exported": {
+      "message": "PNG eksportuotas"
+   },
+   "msg_help": {
+      "message": "Pasirinkite įrankį ir pieškite puslapyje"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint negali piešti šiame puslapyje"
+   },
+   "msg_nothing_clear": {
+      "message": "Nėra ko valyti"
+   },
+   "msg_onboard": {
+      "message": "Pasirinkite įrankį ir pieškite tiesiai puslapyje. Vilkite įrankių juostos antraštę, kad perkeltumėte ją kur norite."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: spustelėjimų praleidimas įjungtas – paspauskite Alt+Shift+W arba Esc, kad vėl pieštumėte"
+   },
+   "msg_saved": {
+      "message": "Piešinys išsaugotas"
+   },
+   "shape_arrow": {
+      "message": "Rodyklė"
+   },
+   "shape_ellipse": {
+      "message": "Apskritimas"
+   },
+   "shape_hexagon": {
+      "message": "Šešiakampis"
+   },
+   "shape_line": {
+      "message": "Linija"
+   },
+   "shape_rect": {
+      "message": "Stačiakampis"
+   },
+   "shape_triangle": {
+      "message": "Trikampis"
+   },
+   "text_14": {
+      "message": "Dubliuoti"
+   },
+   "text_15": {
+      "message": "Ištrinti"
+   },
+   "text_16": {
+      "message": "Išplėstiniai"
+   },
+   "text_17": {
+      "message": "Drobės fonas"
+   },
+   "text_18": {
+      "message": "Išsaugoti PNG"
+   },
+   "text_19": {
+      "message": "Spausdinti"
+   },
+   "text_2": {
+      "message": "Užpildas"
+   },
+   "text_20": {
+      "message": "Ekrano kopija"
+   },
+   "text_21": {
+      "message": "Išsaugoti piešinį"
+   },
+   "text_22": {
+      "message": "Supratau"
+   },
+   "text_4": {
+      "message": "Linija"
+   },
+   "text_5": {
+      "message": "Šešėlis"
+   },
+   "text_color": {
+      "message": "Spalva"
+   },
+   "text_density": {
+      "message": "Tankis"
+   },
+   "text_offset": {
+      "message": "Poslinkis"
+   },
+   "text_opacity": {
+      "message": "Dengimas"
+   },
+   "text_placeholder": {
+      "message": "Rašykite…"
+   },
+   "text_size": {
+      "message": "Dydis"
+   },
+   "text_spread": {
+      "message": "Sklaida"
+   },
+   "text_textcolor": {
+      "message": "Teksto spalva"
+   },
+   "title_1": {
+      "message": "Uždaryti"
+   },
+   "title_25": {
+      "message": "Išvalyti visus piešinius"
+   },
+   "title_3": {
+      "message": "Anuliuoti"
+   },
+   "title_35": {
+      "message": "Praleisti spustelėjimus puslapiui (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Atkurti mastelį"
+   },
+   "title_38": {
+      "message": "Suskleisti"
+   },
+   "title_4": {
+      "message": "Perdaryti"
+   },
+   "title_custom_bg": {
+      "message": "Pasirinktinis fonas"
+   },
+   "title_custom_color": {
+      "message": "Pasirinktinė spalva"
+   },
+   "title_expand": {
+      "message": "Išskleisti Web Paint"
+   },
+   "title_help": {
+      "message": "Pagalba"
+   },
+   "title_nofill": {
+      "message": "Be užpildo"
+   },
+   "title_transparent": {
+      "message": "Skaidrus"
+   },
+   "title_zoomin": {
+      "message": "Priartinti"
+   },
+   "title_zoomout": {
+      "message": "Nutolinti"
+   },
+   "tool_draw": {
+      "message": "Rašiklis"
+   },
+   "tool_eraser": {
+      "message": "Trintukas"
+   },
+   "tool_select": {
+      "message": "Žymėti ir perkelti"
+   },
+   "tool_shapes": {
+      "message": "Figūros"
+   },
+   "tool_spray": {
+      "message": "Purškiklis"
+   },
+   "tool_text": {
+      "message": "Tekstas"
+   }
+}

@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Zeichnen Sie mit einfachen Werkzeugen direkt auf jeder Website und drucken Sie das Ergebnis aus."
+   },
+   "AppName": {
+      "message": "Web Paint für Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Startseite"
+   },
+   "RateUs": {
+      "message": "Bitte bewerten Sie uns!"
+   },
+   "aria_shapes": {
+      "message": "Formen"
+   },
+   "aria_tools": {
+      "message": "Werkzeuge"
+   },
+   "cmd_passthrough": {
+      "message": "Durchklick-Modus ein-/ausschalten"
+   },
+   "cmd_toggle": {
+      "message": "Web Paint auf der aktuellen Seite ein-/ausschalten"
+   },
+   "context_1": {
+      "message": "In Tab öffnen"
+   },
+   "context_2": {
+      "message": "Auf der Seite öffnen"
+   },
+   "context_3": {
+      "message": "In Fenster öffnen"
+   },
+   "context_4": {
+      "message": "In Popup öffnen"
+   },
+   "hint_eraser": {
+      "message": "Ziehen Sie über einen Strich oder eine Form, um sie zu löschen."
+   },
+   "hint_select": {
+      "message": "Klicken Sie eine Zeichnung an, um sie auszuwählen, und ziehen Sie sie zum Verschieben. Mit \u003Cb>Entf\u003C/b> löschen Sie sie."
+   },
+   "msg_capture_error": {
+      "message": "Diese Seite konnte nicht aufgenommen werden"
+   },
+   "msg_captured": {
+      "message": "Screenshot aufgenommen"
+   },
+   "msg_cleared": {
+      "message": "Zeichenfläche geleert"
+   },
+   "msg_export_error": {
+      "message": "Die Zeichnung konnte nicht exportiert werden"
+   },
+   "msg_exported": {
+      "message": "PNG exportiert"
+   },
+   "msg_help": {
+      "message": "Wählen Sie ein Werkzeug und zeichnen Sie auf der Seite"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint kann auf dieser Seite nicht zeichnen"
+   },
+   "msg_nothing_clear": {
+      "message": "Nichts zu löschen"
+   },
+   "msg_onboard": {
+      "message": "Wählen Sie ein Werkzeug und zeichnen Sie direkt auf der Seite. Ziehen Sie die Kopfzeile der Symbolleiste, um sie zu verschieben."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: Durchklicken ist aktiv - drücken Sie Alt+Shift+W oder Esc, um wieder zu zeichnen"
+   },
+   "msg_saved": {
+      "message": "Zeichnung gespeichert"
+   },
+   "shape_arrow": {
+      "message": "Pfeil"
+   },
+   "shape_ellipse": {
+      "message": "Kreis"
+   },
+   "shape_hexagon": {
+      "message": "Sechseck"
+   },
+   "shape_line": {
+      "message": "Linie"
+   },
+   "shape_rect": {
+      "message": "Rechteck"
+   },
+   "shape_triangle": {
+      "message": "Dreieck"
+   },
+   "text_14": {
+      "message": "Duplizieren"
+   },
+   "text_15": {
+      "message": "Löschen"
+   },
+   "text_16": {
+      "message": "Erweitert"
+   },
+   "text_17": {
+      "message": "Hintergrund"
+   },
+   "text_18": {
+      "message": "PNG speichern"
+   },
+   "text_19": {
+      "message": "Drucken"
+   },
+   "text_2": {
+      "message": "Füllung"
+   },
+   "text_20": {
+      "message": "Screenshot"
+   },
+   "text_21": {
+      "message": "Zeichnung speichern"
+   },
+   "text_22": {
+      "message": "Verstanden"
+   },
+   "text_4": {
+      "message": "Strich"
+   },
+   "text_5": {
+      "message": "Schatten"
+   },
+   "text_color": {
+      "message": "Farbe"
+   },
+   "text_density": {
+      "message": "Dichte"
+   },
+   "text_offset": {
+      "message": "Versatz"
+   },
+   "text_opacity": {
+      "message": "Deckkraft"
+   },
+   "text_placeholder": {
+      "message": "Tippen…"
+   },
+   "text_size": {
+      "message": "Größe"
+   },
+   "text_spread": {
+      "message": "Streuung"
+   },
+   "text_textcolor": {
+      "message": "Textfarbe"
+   },
+   "title_1": {
+      "message": "Schließen"
+   },
+   "title_25": {
+      "message": "Alle Zeichnungen löschen"
+   },
+   "title_3": {
+      "message": "Rückgängig"
+   },
+   "title_35": {
+      "message": "Zur Seite durchklicken (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Zoom zurücksetzen"
+   },
+   "title_38": {
+      "message": "Minimieren"
+   },
+   "title_4": {
+      "message": "Wiederherstellen"
+   },
+   "title_custom_bg": {
+      "message": "Eigener Hintergrund"
+   },
+   "title_custom_color": {
+      "message": "Eigene Farbe"
+   },
+   "title_expand": {
+      "message": "Web Paint ausklappen"
+   },
+   "title_help": {
+      "message": "Hilfe"
+   },
+   "title_nofill": {
+      "message": "Keine Füllung"
+   },
+   "title_transparent": {
+      "message": "Transparent"
+   },
+   "title_zoomin": {
+      "message": "Vergrößern"
+   },
+   "title_zoomout": {
+      "message": "Verkleinern"
+   },
+   "tool_draw": {
+      "message": "Stift"
+   },
+   "tool_eraser": {
+      "message": "Radierer"
+   },
+   "tool_select": {
+      "message": "Auswählen & verschieben"
+   },
+   "tool_shapes": {
+      "message": "Formen"
+   },
+   "tool_spray": {
+      "message": "Sprühdose"
+   },
+   "tool_text": {
+      "message": "Text"
+   }
+}

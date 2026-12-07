@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Gambar langsung di situs web mana pun dengan alat gambar yang sederhana, lalu cetak hasilnya."
+   },
+   "AppName": {
+      "message": "Web Paint untuk Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Beranda"
+   },
+   "RateUs": {
+      "message": "Beri kami rating!"
+   },
+   "aria_shapes": {
+      "message": "Bentuk"
+   },
+   "aria_tools": {
+      "message": "Alat"
+   },
+   "cmd_passthrough": {
+      "message": "Alihkan mode tembus klik"
+   },
+   "cmd_toggle": {
+      "message": "Alihkan Web Paint di halaman saat ini"
+   },
+   "context_1": {
+      "message": "Buka di tab"
+   },
+   "context_2": {
+      "message": "Buka di halaman"
+   },
+   "context_3": {
+      "message": "Buka di jendela"
+   },
+   "context_4": {
+      "message": "Buka di popup"
+   },
+   "hint_eraser": {
+      "message": "Seret melintasi garis atau bentuk apa pun untuk menghapusnya."
+   },
+   "hint_select": {
+      "message": "Klik gambar mana pun untuk memilihnya, lalu seret untuk memindahkannya. Tekan \u003Cb>Delete\u003C/b> untuk menghapusnya."
+   },
+   "msg_capture_error": {
+      "message": "Tidak dapat menangkap halaman ini"
+   },
+   "msg_captured": {
+      "message": "Tangkapan layar diambil"
+   },
+   "msg_cleared": {
+      "message": "Kanvas dibersihkan"
+   },
+   "msg_export_error": {
+      "message": "Tidak dapat mengekspor gambar"
+   },
+   "msg_exported": {
+      "message": "PNG diekspor"
+   },
+   "msg_help": {
+      "message": "Pilih alat, lalu gambar di halaman"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint tidak dapat menggambar di halaman ini"
+   },
+   "msg_nothing_clear": {
+      "message": "Tidak ada yang bisa dihapus"
+   },
+   "msg_onboard": {
+      "message": "Pilih alat dan langsung gambar di halaman. Seret bagian atas bilah alat untuk memindahkannya ke mana saja."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: mode tembus klik aktif - tekan Alt+Shift+W atau Esc untuk menggambar lagi"
+   },
+   "msg_saved": {
+      "message": "Gambar disimpan"
+   },
+   "shape_arrow": {
+      "message": "Panah"
+   },
+   "shape_ellipse": {
+      "message": "Lingkaran"
+   },
+   "shape_hexagon": {
+      "message": "Segi enam"
+   },
+   "shape_line": {
+      "message": "Garis"
+   },
+   "shape_rect": {
+      "message": "Persegi panjang"
+   },
+   "shape_triangle": {
+      "message": "Segitiga"
+   },
+   "text_14": {
+      "message": "Duplikat"
+   },
+   "text_15": {
+      "message": "Hapus"
+   },
+   "text_16": {
+      "message": "Lanjutan"
+   },
+   "text_17": {
+      "message": "Latar kanvas"
+   },
+   "text_18": {
+      "message": "Simpan PNG"
+   },
+   "text_19": {
+      "message": "Cetak"
+   },
+   "text_2": {
+      "message": "Isian"
+   },
+   "text_20": {
+      "message": "Tangkapan layar"
+   },
+   "text_21": {
+      "message": "Simpan gambar"
+   },
+   "text_22": {
+      "message": "Mengerti"
+   },
+   "text_4": {
+      "message": "Garis"
+   },
+   "text_5": {
+      "message": "Bayangan"
+   },
+   "text_color": {
+      "message": "Warna"
+   },
+   "text_density": {
+      "message": "Kerapatan"
+   },
+   "text_offset": {
+      "message": "Geser"
+   },
+   "text_opacity": {
+      "message": "Opasitas"
+   },
+   "text_placeholder": {
+      "message": "Ketik…"
+   },
+   "text_size": {
+      "message": "Ukuran"
+   },
+   "text_spread": {
+      "message": "Sebaran"
+   },
+   "text_textcolor": {
+      "message": "Warna teks"
+   },
+   "title_1": {
+      "message": "Tutup"
+   },
+   "title_25": {
+      "message": "Hapus semua gambar"
+   },
+   "title_3": {
+      "message": "Urungkan"
+   },
+   "title_35": {
+      "message": "Tembus klik ke halaman (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Setel ulang zoom"
+   },
+   "title_38": {
+      "message": "Ciutkan"
+   },
+   "title_4": {
+      "message": "Ulangi"
+   },
+   "title_custom_bg": {
+      "message": "Latar belakang khusus"
+   },
+   "title_custom_color": {
+      "message": "Warna khusus"
+   },
+   "title_expand": {
+      "message": "Perluas Web Paint"
+   },
+   "title_help": {
+      "message": "Bantuan"
+   },
+   "title_nofill": {
+      "message": "Tanpa isian"
+   },
+   "title_transparent": {
+      "message": "Transparan"
+   },
+   "title_zoomin": {
+      "message": "Perbesar"
+   },
+   "title_zoomout": {
+      "message": "Perkecil"
+   },
+   "tool_draw": {
+      "message": "Pena"
+   },
+   "tool_eraser": {
+      "message": "Penghapus"
+   },
+   "tool_select": {
+      "message": "Pilih & pindahkan"
+   },
+   "tool_shapes": {
+      "message": "Bentuk"
+   },
+   "tool_spray": {
+      "message": "Semprot"
+   },
+   "tool_text": {
+      "message": "Teks"
+   }
+}

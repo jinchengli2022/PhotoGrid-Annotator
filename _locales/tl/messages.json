@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Gumuhit sa kahit anong website gamit ang mga simpleng drawing tool, tapos i-print ang resulta."
+   },
+   "AppName": {
+      "message": "Web Paint para sa Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Homepage"
+   },
+   "RateUs": {
+      "message": "Paki-rate kami!"
+   },
+   "aria_shapes": {
+      "message": "Mga hugis"
+   },
+   "aria_tools": {
+      "message": "Mga tool"
+   },
+   "cmd_passthrough": {
+      "message": "I-toggle ang click-through mode"
+   },
+   "cmd_toggle": {
+      "message": "I-toggle ang Web Paint sa kasalukuyang page"
+   },
+   "context_1": {
+      "message": "Buksan sa tab"
+   },
+   "context_2": {
+      "message": "Buksan sa page"
+   },
+   "context_3": {
+      "message": "Buksan sa window"
+   },
+   "context_4": {
+      "message": "Buksan sa popup"
+   },
+   "hint_eraser": {
+      "message": "I-drag sa alinmang stroke o hugis para burahin ito."
+   },
+   "hint_select": {
+      "message": "I-click ang alinmang guhit para piliin ito, tapos i-drag para ilipat. Pindutin ang <b>Delete</b> para alisin ito."
+   },
+   "msg_capture_error": {
+      "message": "Hindi ma-capture ang page na ito"
+   },
+   "msg_captured": {
+      "message": "Na-capture ang screenshot"
+   },
+   "msg_cleared": {
+      "message": "Na-clear ang canvas"
+   },
+   "msg_export_error": {
+      "message": "Hindi ma-export ang guhit"
+   },
+   "msg_exported": {
+      "message": "Na-export ang PNG"
+   },
+   "msg_help": {
+      "message": "Pumili ng tool, tapos gumuhit sa page"
+   },
+   "msg_inject_error": {
+      "message": "Hindi makakaguhit ang Web Paint sa page na ito"
+   },
+   "msg_nothing_clear": {
+      "message": "Walang dapat i-clear"
+   },
+   "msg_onboard": {
+      "message": "Pumili ng tool at gumuhit mismo sa page. I-drag ang header ng toolbar para ilipat ito kahit saan."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: naka-on ang click-through - pindutin ang Alt+Shift+W o Esc para gumuhit ulit"
+   },
+   "msg_saved": {
+      "message": "Na-save ang guhit"
+   },
+   "shape_arrow": {
+      "message": "Arrow"
+   },
+   "shape_ellipse": {
+      "message": "Bilog"
+   },
+   "shape_hexagon": {
+      "message": "Heksagono"
+   },
+   "shape_line": {
+      "message": "Linya"
+   },
+   "shape_rect": {
+      "message": "Rektanggulo"
+   },
+   "shape_triangle": {
+      "message": "Tatsulok"
+   },
+   "text_14": {
+      "message": "I-duplicate"
+   },
+   "text_15": {
+      "message": "I-delete"
+   },
+   "text_16": {
+      "message": "Advanced"
+   },
+   "text_17": {
+      "message": "Background ng canvas"
+   },
+   "text_18": {
+      "message": "I-save ang PNG"
+   },
+   "text_19": {
+      "message": "I-print"
+   },
+   "text_2": {
+      "message": "Fill"
+   },
+   "text_20": {
+      "message": "Screenshot"
+   },
+   "text_21": {
+      "message": "I-save ang guhit"
+   },
+   "text_22": {
+      "message": "Sige"
+   },
+   "text_4": {
+      "message": "Stroke"
+   },
+   "text_5": {
+      "message": "Anino"
+   },
+   "text_color": {
+      "message": "Kulay"
+   },
+   "text_density": {
+      "message": "Density"
+   },
+   "text_offset": {
+      "message": "Offset"
+   },
+   "text_opacity": {
+      "message": "Opacity"
+   },
+   "text_placeholder": {
+      "message": "Mag-type…"
+   },
+   "text_size": {
+      "message": "Laki"
+   },
+   "text_spread": {
+      "message": "Spread"
+   },
+   "text_textcolor": {
+      "message": "Kulay ng text"
+   },
+   "title_1": {
+      "message": "Isara"
+   },
+   "title_25": {
+      "message": "I-clear ang lahat ng guhit"
+   },
+   "title_3": {
+      "message": "I-undo"
+   },
+   "title_35": {
+      "message": "Click through papunta sa page (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "I-reset ang zoom"
+   },
+   "title_38": {
+      "message": "I-minimize"
+   },
+   "title_4": {
+      "message": "I-redo"
+   },
+   "title_custom_bg": {
+      "message": "Custom na background"
+   },
+   "title_custom_color": {
+      "message": "Custom na kulay"
+   },
+   "title_expand": {
+      "message": "I-expand ang Web Paint"
+   },
+   "title_help": {
+      "message": "Tulong"
+   },
+   "title_nofill": {
+      "message": "Walang fill"
+   },
+   "title_transparent": {
+      "message": "Transparent"
+   },
+   "title_zoomin": {
+      "message": "Mag-zoom in"
+   },
+   "title_zoomout": {
+      "message": "Mag-zoom out"
+   },
+   "tool_draw": {
+      "message": "Pen"
+   },
+   "tool_eraser": {
+      "message": "Pambura"
+   },
+   "tool_select": {
+      "message": "Piliin at ilipat"
+   },
+   "tool_shapes": {
+      "message": "Mga hugis"
+   },
+   "tool_spray": {
+      "message": "Spray"
+   },
+   "tool_text": {
+      "message": "Text"
+   }
+}

@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Joonista otse mis tahes veebisaidil lihtsate joonistusvahenditega ja prindi tulemus välja."
+   },
+   "AppName": {
+      "message": "Web Paint Google Chrome™ jaoks"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Koduleht"
+   },
+   "RateUs": {
+      "message": "Anna meile hinnang!"
+   },
+   "aria_shapes": {
+      "message": "Kujundid"
+   },
+   "aria_tools": {
+      "message": "Tööriistad"
+   },
+   "cmd_passthrough": {
+      "message": "Lülita läbiklõpsamine sisse või välja"
+   },
+   "cmd_toggle": {
+      "message": "Lülita Web Paint praegusel lehel sisse või välja"
+   },
+   "context_1": {
+      "message": "Ava vahekaardil"
+   },
+   "context_2": {
+      "message": "Ava lehel"
+   },
+   "context_3": {
+      "message": "Ava aknas"
+   },
+   "context_4": {
+      "message": "Ava hüpikaknas"
+   },
+   "hint_eraser": {
+      "message": "Kustutamiseks lohista üle joone või kujundi."
+   },
+   "hint_select": {
+      "message": "Klõpsa joonisel, et see valida, ja lohista, et seda liigutada. Eemaldamiseks vajuta \u003Cb>Delete\u003C/b>."
+   },
+   "msg_capture_error": {
+      "message": "Sellest lehest ei õnnestunud kuvatõmmist teha"
+   },
+   "msg_captured": {
+      "message": "Kuvatõmmis tehtud"
+   },
+   "msg_cleared": {
+      "message": "Lõuend on tühjendatud"
+   },
+   "msg_export_error": {
+      "message": "Joonist ei õnnestunud eksportida"
+   },
+   "msg_exported": {
+      "message": "PNG eksporditud"
+   },
+   "msg_help": {
+      "message": "Vali tööriist ja joonista lehele"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint ei saa sellele lehele joonistada"
+   },
+   "msg_nothing_clear": {
+      "message": "Pole midagi tühjendada"
+   },
+   "msg_onboard": {
+      "message": "Vali tööriist ja joonista otse lehele. Tööriistariba mujale viimiseks lohista selle päisest."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: läbiklõpsamine on sees – joonistamiseks vajuta Alt+Shift+W või Esc"
+   },
+   "msg_saved": {
+      "message": "Joonis salvestatud"
+   },
+   "shape_arrow": {
+      "message": "Nool"
+   },
+   "shape_ellipse": {
+      "message": "Ring"
+   },
+   "shape_hexagon": {
+      "message": "Kuusnurk"
+   },
+   "shape_line": {
+      "message": "Joon"
+   },
+   "shape_rect": {
+      "message": "Ristkülik"
+   },
+   "shape_triangle": {
+      "message": "Kolmnurk"
+   },
+   "text_14": {
+      "message": "Dubleeri"
+   },
+   "text_15": {
+      "message": "Kustuta"
+   },
+   "text_16": {
+      "message": "Täpsemalt"
+   },
+   "text_17": {
+      "message": "Lõuendi taust"
+   },
+   "text_18": {
+      "message": "Salvesta PNG"
+   },
+   "text_19": {
+      "message": "Prindi"
+   },
+   "text_2": {
+      "message": "Täide"
+   },
+   "text_20": {
+      "message": "Kuvatõmmis"
+   },
+   "text_21": {
+      "message": "Salvesta joonis"
+   },
+   "text_22": {
+      "message": "Selge"
+   },
+   "text_4": {
+      "message": "Joon"
+   },
+   "text_5": {
+      "message": "Vari"
+   },
+   "text_color": {
+      "message": "Värv"
+   },
+   "text_density": {
+      "message": "Tihedus"
+   },
+   "text_offset": {
+      "message": "Nihe"
+   },
+   "text_opacity": {
+      "message": "Katvus"
+   },
+   "text_placeholder": {
+      "message": "Kirjuta…"
+   },
+   "text_size": {
+      "message": "Suurus"
+   },
+   "text_spread": {
+      "message": "Hajuvus"
+   },
+   "text_textcolor": {
+      "message": "Tekstivärv"
+   },
+   "title_1": {
+      "message": "Sulge"
+   },
+   "title_25": {
+      "message": "Kustuta kõik joonised"
+   },
+   "title_3": {
+      "message": "Võta tagasi"
+   },
+   "title_35": {
+      "message": "Klõpsa läbi lehele (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Lähtesta suum"
+   },
+   "title_38": {
+      "message": "Minimeeri"
+   },
+   "title_4": {
+      "message": "Tee uuesti"
+   },
+   "title_custom_bg": {
+      "message": "Kohandatud taust"
+   },
+   "title_custom_color": {
+      "message": "Kohandatud värv"
+   },
+   "title_expand": {
+      "message": "Laienda Web Painti"
+   },
+   "title_help": {
+      "message": "Abi"
+   },
+   "title_nofill": {
+      "message": "Täiteta"
+   },
+   "title_transparent": {
+      "message": "Läbipaistev"
+   },
+   "title_zoomin": {
+      "message": "Suurenda"
+   },
+   "title_zoomout": {
+      "message": "Vähenda"
+   },
+   "tool_draw": {
+      "message": "Pliiats"
+   },
+   "tool_eraser": {
+      "message": "Kustutuskumm"
+   },
+   "tool_select": {
+      "message": "Vali ja liiguta"
+   },
+   "tool_shapes": {
+      "message": "Kujundid"
+   },
+   "tool_spray": {
+      "message": "Pihusti"
+   },
+   "tool_text": {
+      "message": "Tekst"
+   }
+}

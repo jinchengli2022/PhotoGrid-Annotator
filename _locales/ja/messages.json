@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "シンプルな描画ツールで、どんなウェブページにも自由に書き込み。そのまま印刷できます。"
+   },
+   "AppName": {
+      "message": "Google Chrome™ 用 Web Paint"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "ホームページ"
+   },
+   "RateUs": {
+      "message": "評価をお願いします！"
+   },
+   "aria_shapes": {
+      "message": "図形"
+   },
+   "aria_tools": {
+      "message": "ツール"
+   },
+   "cmd_passthrough": {
+      "message": "クリックスルーモードの切り替え"
+   },
+   "cmd_toggle": {
+      "message": "現在のページで Web Paint を切り替え"
+   },
+   "context_1": {
+      "message": "タブで開く"
+   },
+   "context_2": {
+      "message": "ページ上で開く"
+   },
+   "context_3": {
+      "message": "ウィンドウで開く"
+   },
+   "context_4": {
+      "message": "ポップアップで開く"
+   },
+   "hint_eraser": {
+      "message": "消したい線や図形の上をドラッグします。"
+   },
+   "hint_select": {
+      "message": "描画をクリックして選択し、ドラッグして移動します。\u003Cb>Delete\u003C/b> キーを押すと削除できます。"
+   },
+   "msg_capture_error": {
+      "message": "このページをキャプチャできませんでした"
+   },
+   "msg_captured": {
+      "message": "スクリーンショットを撮影しました"
+   },
+   "msg_cleared": {
+      "message": "キャンバスを消去しました"
+   },
+   "msg_export_error": {
+      "message": "描画をエクスポートできませんでした"
+   },
+   "msg_exported": {
+      "message": "PNG をエクスポートしました"
+   },
+   "msg_help": {
+      "message": "ツールを選んでページに描画しましょう"
+   },
+   "msg_inject_error": {
+      "message": "このページでは Web Paint を使用できません"
+   },
+   "msg_nothing_clear": {
+      "message": "消去するものがありません"
+   },
+   "msg_onboard": {
+      "message": "ツールを選んでページに直接描画できます。ツールバーのヘッダーをドラッグすると好きな位置に移動できます。"
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: クリックスルーが有効です - Alt+Shift+W または Esc で描画に戻ります"
+   },
+   "msg_saved": {
+      "message": "描画を保存しました"
+   },
+   "shape_arrow": {
+      "message": "矢印"
+   },
+   "shape_ellipse": {
+      "message": "円"
+   },
+   "shape_hexagon": {
+      "message": "六角形"
+   },
+   "shape_line": {
+      "message": "直線"
+   },
+   "shape_rect": {
+      "message": "四角形"
+   },
+   "shape_triangle": {
+      "message": "三角形"
+   },
+   "text_14": {
+      "message": "複製"
+   },
+   "text_15": {
+      "message": "削除"
+   },
+   "text_16": {
+      "message": "詳細設定"
+   },
+   "text_17": {
+      "message": "キャンバスの背景"
+   },
+   "text_18": {
+      "message": "PNG を保存"
+   },
+   "text_19": {
+      "message": "印刷"
+   },
+   "text_2": {
+      "message": "塗りつぶし"
+   },
+   "text_20": {
+      "message": "スクリーンショット"
+   },
+   "text_21": {
+      "message": "描画を保存"
+   },
+   "text_22": {
+      "message": "了解"
+   },
+   "text_4": {
+      "message": "線"
+   },
+   "text_5": {
+      "message": "影"
+   },
+   "text_color": {
+      "message": "色"
+   },
+   "text_density": {
+      "message": "密度"
+   },
+   "text_offset": {
+      "message": "距離"
+   },
+   "text_opacity": {
+      "message": "不透明度"
+   },
+   "text_placeholder": {
+      "message": "入力…"
+   },
+   "text_size": {
+      "message": "サイズ"
+   },
+   "text_spread": {
+      "message": "広がり"
+   },
+   "text_textcolor": {
+      "message": "文字色"
+   },
+   "title_1": {
+      "message": "閉じる"
+   },
+   "title_25": {
+      "message": "すべての描画を消去"
+   },
+   "title_3": {
+      "message": "元に戻す"
+   },
+   "title_35": {
+      "message": "ページをクリックできるようにする (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "ズームをリセット"
+   },
+   "title_38": {
+      "message": "最小化"
+   },
+   "title_4": {
+      "message": "やり直し"
+   },
+   "title_custom_bg": {
+      "message": "カスタム背景"
+   },
+   "title_custom_color": {
+      "message": "カスタムカラー"
+   },
+   "title_expand": {
+      "message": "Web Paint を展開"
+   },
+   "title_help": {
+      "message": "ヘルプ"
+   },
+   "title_nofill": {
+      "message": "塗りつぶしなし"
+   },
+   "title_transparent": {
+      "message": "透明"
+   },
+   "title_zoomin": {
+      "message": "拡大"
+   },
+   "title_zoomout": {
+      "message": "縮小"
+   },
+   "tool_draw": {
+      "message": "ペン"
+   },
+   "tool_eraser": {
+      "message": "消しゴム"
+   },
+   "tool_select": {
+      "message": "選択と移動"
+   },
+   "tool_shapes": {
+      "message": "図形"
+   },
+   "tool_spray": {
+      "message": "スプレー"
+   },
+   "tool_text": {
+      "message": "テキスト"
+   }
+}

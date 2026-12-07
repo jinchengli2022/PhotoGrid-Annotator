@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "با ابزارهای ساده نقاشی روی هر وب‌سایتی بکشید، سپس نتیجه را چاپ کنید."
+   },
+   "AppName": {
+      "message": "Web Paint برای Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "صفحه نخست"
+   },
+   "RateUs": {
+      "message": "لطفاً به ما امتیاز دهید!"
+   },
+   "aria_shapes": {
+      "message": "شکل‌ها"
+   },
+   "aria_tools": {
+      "message": "ابزارها"
+   },
+   "cmd_passthrough": {
+      "message": "تغییر حالت عبور کلیک"
+   },
+   "cmd_toggle": {
+      "message": "روشن یا خاموش کردن Web Paint در صفحه فعلی"
+   },
+   "context_1": {
+      "message": "باز کردن در برگه"
+   },
+   "context_2": {
+      "message": "باز کردن در صفحه"
+   },
+   "context_3": {
+      "message": "باز کردن در پنجره"
+   },
+   "context_4": {
+      "message": "باز کردن در پنجره بازشو"
+   },
+   "hint_eraser": {
+      "message": "روی هر خط یا شکلی بکشید تا پاک شود."
+   },
+   "hint_select": {
+      "message": "روی هر نقاشی کلیک کنید تا انتخاب شود، سپس بکشید تا جابه‌جا شود. برای حذف، کلید \u003Cb>Delete\u003C/b> را بزنید."
+   },
+   "msg_capture_error": {
+      "message": "نمی‌توان از این صفحه عکس گرفت"
+   },
+   "msg_captured": {
+      "message": "عکس صفحه گرفته شد"
+   },
+   "msg_cleared": {
+      "message": "بوم پاک شد"
+   },
+   "msg_export_error": {
+      "message": "نمی‌توان از نقاشی خروجی گرفت"
+   },
+   "msg_exported": {
+      "message": "خروجی PNG گرفته شد"
+   },
+   "msg_help": {
+      "message": "یک ابزار انتخاب کنید و روی صفحه بکشید"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint نمی‌تواند روی این صفحه نقاشی کند"
+   },
+   "msg_nothing_clear": {
+      "message": "چیزی برای پاک کردن نیست"
+   },
+   "msg_onboard": {
+      "message": "یک ابزار انتخاب کنید و همان‌جا روی صفحه نقاشی بکشید. نوار ابزار را از سربرگ آن بکشید تا هر جا خواستید ببرید."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: حالت عبور کلیک روشن است - برای ادامه نقاشی Alt+Shift+W یا Esc را بزنید"
+   },
+   "msg_saved": {
+      "message": "نقاشی ذخیره شد"
+   },
+   "shape_arrow": {
+      "message": "پیکان"
+   },
+   "shape_ellipse": {
+      "message": "دایره"
+   },
+   "shape_hexagon": {
+      "message": "شش‌ضلعی"
+   },
+   "shape_line": {
+      "message": "خط"
+   },
+   "shape_rect": {
+      "message": "مستطیل"
+   },
+   "shape_triangle": {
+      "message": "مثلث"
+   },
+   "text_14": {
+      "message": "تکثیر"
+   },
+   "text_15": {
+      "message": "حذف"
+   },
+   "text_16": {
+      "message": "پیشرفته"
+   },
+   "text_17": {
+      "message": "پس‌زمینه بوم"
+   },
+   "text_18": {
+      "message": "ذخیره PNG"
+   },
+   "text_19": {
+      "message": "چاپ"
+   },
+   "text_2": {
+      "message": "پرکردن"
+   },
+   "text_20": {
+      "message": "عکس صفحه"
+   },
+   "text_21": {
+      "message": "ذخیره نقاشی"
+   },
+   "text_22": {
+      "message": "متوجه شدم"
+   },
+   "text_4": {
+      "message": "حاشیه"
+   },
+   "text_5": {
+      "message": "سایه"
+   },
+   "text_color": {
+      "message": "رنگ"
+   },
+   "text_density": {
+      "message": "تراکم"
+   },
+   "text_offset": {
+      "message": "فاصله"
+   },
+   "text_opacity": {
+      "message": "شفافیت"
+   },
+   "text_placeholder": {
+      "message": "بنویسید…"
+   },
+   "text_size": {
+      "message": "اندازه"
+   },
+   "text_spread": {
+      "message": "پخش"
+   },
+   "text_textcolor": {
+      "message": "رنگ متن"
+   },
+   "title_1": {
+      "message": "بستن"
+   },
+   "title_25": {
+      "message": "پاک کردن همه نقاشی‌ها"
+   },
+   "title_3": {
+      "message": "واگرد"
+   },
+   "title_35": {
+      "message": "عبور کلیک به صفحه (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "بازنشانی بزرگ‌نمایی"
+   },
+   "title_38": {
+      "message": "جمع کردن"
+   },
+   "title_4": {
+      "message": "ازنو"
+   },
+   "title_custom_bg": {
+      "message": "پس‌زمینه سفارشی"
+   },
+   "title_custom_color": {
+      "message": "رنگ سفارشی"
+   },
+   "title_expand": {
+      "message": "گسترش Web Paint"
+   },
+   "title_help": {
+      "message": "راهنما"
+   },
+   "title_nofill": {
+      "message": "بدون پرکردن"
+   },
+   "title_transparent": {
+      "message": "شفاف"
+   },
+   "title_zoomin": {
+      "message": "بزرگ‌نمایی"
+   },
+   "title_zoomout": {
+      "message": "کوچک‌نمایی"
+   },
+   "tool_draw": {
+      "message": "قلم"
+   },
+   "tool_eraser": {
+      "message": "پاک‌کن"
+   },
+   "tool_select": {
+      "message": "انتخاب و جابه‌جایی"
+   },
+   "tool_shapes": {
+      "message": "شکل‌ها"
+   },
+   "tool_spray": {
+      "message": "اسپری"
+   },
+   "tool_text": {
+      "message": "متن"
+   }
+}

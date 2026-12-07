@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "간단한 그리기 도구로 어떤 웹페이지에나 자유롭게 그리고, 그대로 인쇄하세요."
+   },
+   "AppName": {
+      "message": "Google Chrome™용 Web Paint"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "홈페이지"
+   },
+   "RateUs": {
+      "message": "평가해 주세요!"
+   },
+   "aria_shapes": {
+      "message": "도형"
+   },
+   "aria_tools": {
+      "message": "도구"
+   },
+   "cmd_passthrough": {
+      "message": "클릭 통과 모드 전환"
+   },
+   "cmd_toggle": {
+      "message": "현재 페이지에서 Web Paint 켜기/끄기"
+   },
+   "context_1": {
+      "message": "탭에서 열기"
+   },
+   "context_2": {
+      "message": "페이지 위에서 열기"
+   },
+   "context_3": {
+      "message": "창에서 열기"
+   },
+   "context_4": {
+      "message": "팝업에서 열기"
+   },
+   "hint_eraser": {
+      "message": "지우려는 선이나 도형 위로 드래그하세요."
+   },
+   "hint_select": {
+      "message": "그림을 클릭해 선택한 다음 드래그해 옮기세요. \u003Cb>Delete\u003C/b> 키를 누르면 삭제됩니다."
+   },
+   "msg_capture_error": {
+      "message": "이 페이지를 캡처할 수 없습니다"
+   },
+   "msg_captured": {
+      "message": "스크린샷을 캡처했습니다"
+   },
+   "msg_cleared": {
+      "message": "캔버스를 지웠습니다"
+   },
+   "msg_export_error": {
+      "message": "그림을 내보낼 수 없습니다"
+   },
+   "msg_exported": {
+      "message": "PNG로 내보냈습니다"
+   },
+   "msg_help": {
+      "message": "도구를 고른 다음 페이지에 그려 보세요"
+   },
+   "msg_inject_error": {
+      "message": "이 페이지에서는 Web Paint를 사용할 수 없습니다"
+   },
+   "msg_nothing_clear": {
+      "message": "지울 내용이 없습니다"
+   },
+   "msg_onboard": {
+      "message": "도구를 골라 페이지에 바로 그려 보세요. 툴바 헤더를 드래그하면 원하는 위치로 옮길 수 있습니다."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: 클릭 통과가 켜졌습니다 - 다시 그리려면 Alt+Shift+W 또는 Esc를 누르세요"
+   },
+   "msg_saved": {
+      "message": "그림을 저장했습니다"
+   },
+   "shape_arrow": {
+      "message": "화살표"
+   },
+   "shape_ellipse": {
+      "message": "원"
+   },
+   "shape_hexagon": {
+      "message": "육각형"
+   },
+   "shape_line": {
+      "message": "선"
+   },
+   "shape_rect": {
+      "message": "사각형"
+   },
+   "shape_triangle": {
+      "message": "삼각형"
+   },
+   "text_14": {
+      "message": "복제"
+   },
+   "text_15": {
+      "message": "삭제"
+   },
+   "text_16": {
+      "message": "고급"
+   },
+   "text_17": {
+      "message": "캔버스 배경"
+   },
+   "text_18": {
+      "message": "PNG 저장"
+   },
+   "text_19": {
+      "message": "인쇄"
+   },
+   "text_2": {
+      "message": "채우기"
+   },
+   "text_20": {
+      "message": "스크린샷"
+   },
+   "text_21": {
+      "message": "그림 저장"
+   },
+   "text_22": {
+      "message": "확인"
+   },
+   "text_4": {
+      "message": "선"
+   },
+   "text_5": {
+      "message": "그림자"
+   },
+   "text_color": {
+      "message": "색상"
+   },
+   "text_density": {
+      "message": "밀도"
+   },
+   "text_offset": {
+      "message": "거리"
+   },
+   "text_opacity": {
+      "message": "불투명도"
+   },
+   "text_placeholder": {
+      "message": "입력…"
+   },
+   "text_size": {
+      "message": "크기"
+   },
+   "text_spread": {
+      "message": "퍼짐"
+   },
+   "text_textcolor": {
+      "message": "글자색"
+   },
+   "title_1": {
+      "message": "닫기"
+   },
+   "title_25": {
+      "message": "모든 그림 지우기"
+   },
+   "title_3": {
+      "message": "실행 취소"
+   },
+   "title_35": {
+      "message": "페이지로 클릭 통과 (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "확대/축소 초기화"
+   },
+   "title_38": {
+      "message": "최소화"
+   },
+   "title_4": {
+      "message": "다시 실행"
+   },
+   "title_custom_bg": {
+      "message": "사용자 지정 배경"
+   },
+   "title_custom_color": {
+      "message": "사용자 지정 색상"
+   },
+   "title_expand": {
+      "message": "Web Paint 펼치기"
+   },
+   "title_help": {
+      "message": "도움말"
+   },
+   "title_nofill": {
+      "message": "채우기 없음"
+   },
+   "title_transparent": {
+      "message": "투명"
+   },
+   "title_zoomin": {
+      "message": "확대"
+   },
+   "title_zoomout": {
+      "message": "축소"
+   },
+   "tool_draw": {
+      "message": "펜"
+   },
+   "tool_eraser": {
+      "message": "지우개"
+   },
+   "tool_select": {
+      "message": "선택 및 이동"
+   },
+   "tool_shapes": {
+      "message": "도형"
+   },
+   "tool_spray": {
+      "message": "스프레이"
+   },
+   "tool_text": {
+      "message": "텍스트"
+   }
+}

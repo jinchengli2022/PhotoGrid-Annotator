@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Цртајте по било ком сајту једноставним алаткама за цртање и одмах одштампајте резултат."
+   },
+   "AppName": {
+      "message": "Web Paint за Google Chrome™"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Почетна страница"
+   },
+   "RateUs": {
+      "message": "Молимо оцените нас!"
+   },
+   "aria_shapes": {
+      "message": "Облици"
+   },
+   "aria_tools": {
+      "message": "Алатке"
+   },
+   "cmd_passthrough": {
+      "message": "Укључи или искључи кликтање кроз цртеж"
+   },
+   "cmd_toggle": {
+      "message": "Укључи или искључи Web Paint на текућој страници"
+   },
+   "context_1": {
+      "message": "Отвори у картици"
+   },
+   "context_2": {
+      "message": "Отвори на страници"
+   },
+   "context_3": {
+      "message": "Отвори у прозору"
+   },
+   "context_4": {
+      "message": "Отвори у искачућем прозору"
+   },
+   "hint_eraser": {
+      "message": "Превуците преко било које линије или облика да бисте га обрисали."
+   },
+   "hint_select": {
+      "message": "Кликните на цртеж да бисте га изабрали, па га превуците да бисте га померили. Притисните \u003Cb>Delete\u003C/b> да бисте га уклонили."
+   },
+   "msg_capture_error": {
+      "message": "Није могуће снимити ову страницу"
+   },
+   "msg_captured": {
+      "message": "Снимак екрана је направљен"
+   },
+   "msg_cleared": {
+      "message": "Платно је обрисано"
+   },
+   "msg_export_error": {
+      "message": "Није могуће извести цртеж"
+   },
+   "msg_exported": {
+      "message": "PNG је извезен"
+   },
+   "msg_help": {
+      "message": "Изаберите алатку и цртајте по страници"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint не може да црта на овој страници"
+   },
+   "msg_nothing_clear": {
+      "message": "Нема шта да се обрише"
+   },
+   "msg_onboard": {
+      "message": "Изаберите алатку и цртајте директно по страници. Превуците заглавље траке да бисте је померили било где."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: кликтање кроз цртеж је укључено – притисните Alt+Shift+W или Esc да поново цртате"
+   },
+   "msg_saved": {
+      "message": "Цртеж је сачуван"
+   },
+   "shape_arrow": {
+      "message": "Стрелица"
+   },
+   "shape_ellipse": {
+      "message": "Круг"
+   },
+   "shape_hexagon": {
+      "message": "Шестоугао"
+   },
+   "shape_line": {
+      "message": "Линија"
+   },
+   "shape_rect": {
+      "message": "Правоугаоник"
+   },
+   "shape_triangle": {
+      "message": "Троугао"
+   },
+   "text_14": {
+      "message": "Дуплирај"
+   },
+   "text_15": {
+      "message": "Обриши"
+   },
+   "text_16": {
+      "message": "Напредно"
+   },
+   "text_17": {
+      "message": "Позадина платна"
+   },
+   "text_18": {
+      "message": "Сачувај PNG"
+   },
+   "text_19": {
+      "message": "Штампај"
+   },
+   "text_2": {
+      "message": "Испуна"
+   },
+   "text_20": {
+      "message": "Снимак екрана"
+   },
+   "text_21": {
+      "message": "Сачувај цртеж"
+   },
+   "text_22": {
+      "message": "Разумем"
+   },
+   "text_4": {
+      "message": "Обрис"
+   },
+   "text_5": {
+      "message": "Сенка"
+   },
+   "text_color": {
+      "message": "Боја"
+   },
+   "text_density": {
+      "message": "Густина"
+   },
+   "text_offset": {
+      "message": "Одмак"
+   },
+   "text_opacity": {
+      "message": "Непроз."
+   },
+   "text_placeholder": {
+      "message": "Упишите…"
+   },
+   "text_size": {
+      "message": "Величина"
+   },
+   "text_spread": {
+      "message": "Распон"
+   },
+   "text_textcolor": {
+      "message": "Боја текста"
+   },
+   "title_1": {
+      "message": "Затвори"
+   },
+   "title_25": {
+      "message": "Обриши све цртеже"
+   },
+   "title_3": {
+      "message": "Опозови"
+   },
+   "title_35": {
+      "message": "Кликтање кроз цртеж на страницу (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Поништи увећање"
+   },
+   "title_38": {
+      "message": "Минимизуј"
+   },
+   "title_4": {
+      "message": "Понови"
+   },
+   "title_custom_bg": {
+      "message": "Прилагођена позадина"
+   },
+   "title_custom_color": {
+      "message": "Прилагођена боја"
+   },
+   "title_expand": {
+      "message": "Прошири Web Paint"
+   },
+   "title_help": {
+      "message": "Помоћ"
+   },
+   "title_nofill": {
+      "message": "Без испуне"
+   },
+   "title_transparent": {
+      "message": "Провидно"
+   },
+   "title_zoomin": {
+      "message": "Увећај"
+   },
+   "title_zoomout": {
+      "message": "Умањи"
+   },
+   "tool_draw": {
+      "message": "Оловка"
+   },
+   "tool_eraser": {
+      "message": "Гумица"
+   },
+   "tool_select": {
+      "message": "Изабери и помери"
+   },
+   "tool_shapes": {
+      "message": "Облици"
+   },
+   "tool_spray": {
+      "message": "Спреј"
+   },
+   "tool_text": {
+      "message": "Текст"
+   }
+}

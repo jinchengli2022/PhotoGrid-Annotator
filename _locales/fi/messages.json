@@ -1,0 +1,221 @@
+{
+   "AppDesc": {
+      "message": "Piirrä suoraan millä tahansa verkkosivustolla helpoilla piirtotyökaluilla ja tulosta lopputulos."
+   },
+   "AppName": {
+      "message": "Web Paint Google Chrome™ -selaimelle"
+   },
+   "AppShortName": {
+      "message": "Web Paint"
+   },
+   "Homepage": {
+      "message": "Kotisivu"
+   },
+   "RateUs": {
+      "message": "Arvioi meidät!"
+   },
+   "aria_shapes": {
+      "message": "Kuviot"
+   },
+   "aria_tools": {
+      "message": "Työkalut"
+   },
+   "cmd_passthrough": {
+      "message": "Läpiklikkaus päälle tai pois"
+   },
+   "cmd_toggle": {
+      "message": "Web Paint päälle tai pois nykyisellä sivulla"
+   },
+   "context_1": {
+      "message": "Avaa välilehdellä"
+   },
+   "context_2": {
+      "message": "Avaa sivulla"
+   },
+   "context_3": {
+      "message": "Avaa ikkunassa"
+   },
+   "context_4": {
+      "message": "Avaa ponnahdusikkunassa"
+   },
+   "hint_eraser": {
+      "message": "Pyyhi viiva tai kuvio vetämällä sen yli."
+   },
+   "hint_select": {
+      "message": "Valitse piirustus napsauttamalla ja siirrä sitä vetämällä. Poista se painamalla \u003Cb>Delete\u003C/b>."
+   },
+   "msg_capture_error": {
+      "message": "Tästä sivusta ei voitu ottaa kuvakaappausta"
+   },
+   "msg_captured": {
+      "message": "Kuvakaappaus otettu"
+   },
+   "msg_cleared": {
+      "message": "Piirtoalue tyhjennetty"
+   },
+   "msg_export_error": {
+      "message": "Piirustusta ei voitu viedä"
+   },
+   "msg_exported": {
+      "message": "PNG viety"
+   },
+   "msg_help": {
+      "message": "Valitse työkalu ja piirrä sivulle"
+   },
+   "msg_inject_error": {
+      "message": "Web Paint ei voi piirtää tälle sivulle"
+   },
+   "msg_nothing_clear": {
+      "message": "Ei mitään tyhjennettävää"
+   },
+   "msg_onboard": {
+      "message": "Valitse työkalu ja piirrä suoraan sivulle. Siirrä työkalupalkkia haluamaasi kohtaan vetämällä sen yläreunasta."
+   },
+   "msg_passthrough": {
+      "message": "Web Paint: läpiklikkaus on päällä – palaa piirtämiseen painamalla Alt+Shift+W tai Esc"
+   },
+   "msg_saved": {
+      "message": "Piirustus tallennettu"
+   },
+   "shape_arrow": {
+      "message": "Nuoli"
+   },
+   "shape_ellipse": {
+      "message": "Ympyrä"
+   },
+   "shape_hexagon": {
+      "message": "Kuusikulmio"
+   },
+   "shape_line": {
+      "message": "Viiva"
+   },
+   "shape_rect": {
+      "message": "Suorakulmio"
+   },
+   "shape_triangle": {
+      "message": "Kolmio"
+   },
+   "text_14": {
+      "message": "Monista"
+   },
+   "text_15": {
+      "message": "Poista"
+   },
+   "text_16": {
+      "message": "Lisäasetukset"
+   },
+   "text_17": {
+      "message": "Piirtoalueen tausta"
+   },
+   "text_18": {
+      "message": "Tallenna PNG"
+   },
+   "text_19": {
+      "message": "Tulosta"
+   },
+   "text_2": {
+      "message": "Täyttö"
+   },
+   "text_20": {
+      "message": "Kuvakaappaus"
+   },
+   "text_21": {
+      "message": "Tallenna piirustus"
+   },
+   "text_22": {
+      "message": "Selvä"
+   },
+   "text_4": {
+      "message": "Viiva"
+   },
+   "text_5": {
+      "message": "Varjo"
+   },
+   "text_color": {
+      "message": "Väri"
+   },
+   "text_density": {
+      "message": "Tiheys"
+   },
+   "text_offset": {
+      "message": "Siirtymä"
+   },
+   "text_opacity": {
+      "message": "Peitto"
+   },
+   "text_placeholder": {
+      "message": "Kirjoita…"
+   },
+   "text_size": {
+      "message": "Koko"
+   },
+   "text_spread": {
+      "message": "Hajonta"
+   },
+   "text_textcolor": {
+      "message": "Tekstiväri"
+   },
+   "title_1": {
+      "message": "Sulje"
+   },
+   "title_25": {
+      "message": "Tyhjennä kaikki piirustukset"
+   },
+   "title_3": {
+      "message": "Kumoa"
+   },
+   "title_35": {
+      "message": "Klikkaa sivun läpi (Alt+Shift+W)"
+   },
+   "title_37": {
+      "message": "Palauta zoomaus"
+   },
+   "title_38": {
+      "message": "Pienennä"
+   },
+   "title_4": {
+      "message": "Tee uudelleen"
+   },
+   "title_custom_bg": {
+      "message": "Oma tausta"
+   },
+   "title_custom_color": {
+      "message": "Oma väri"
+   },
+   "title_expand": {
+      "message": "Laajenna Web Paint"
+   },
+   "title_help": {
+      "message": "Ohje"
+   },
+   "title_nofill": {
+      "message": "Ei täyttöä"
+   },
+   "title_transparent": {
+      "message": "Läpinäkyvä"
+   },
+   "title_zoomin": {
+      "message": "Lähennä"
+   },
+   "title_zoomout": {
+      "message": "Loitonna"
+   },
+   "tool_draw": {
+      "message": "Kynä"
+   },
+   "tool_eraser": {
+      "message": "Pyyhekumi"
+   },
+   "tool_select": {
+      "message": "Valitse ja siirrä"
+   },
+   "tool_shapes": {
+      "message": "Kuviot"
+   },
+   "tool_spray": {
+      "message": "Suihke"
+   },
+   "tool_text": {
+      "message": "Teksti"
+   }
+}
